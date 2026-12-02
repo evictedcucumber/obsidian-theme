@@ -1,10 +1,13 @@
 {
   description = "Custom Dracula Obsidian theme";
 
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+  inputs = {
+    my-nixpkgs.url = "github:evictedcucumber/nixpkgs";
+    nixpkgs.follows = "my-nixpkgs/nixpkgs";
+  };
 
   outputs =
-    { self, nixpkgs }:
+    { self, nixpkgs, ... }:
     let
       systems = [
         "x86_64-linux"
