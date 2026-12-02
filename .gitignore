@@ -5,5 +5,5 @@ backup/
 result
 result-*
 .direnv/
-local.mk
+local.just
 /.claude/worktrees

@@ -15,12 +15,12 @@
       forAllSystems = f: nixpkgs.lib.genAttrs systems (system: f nixpkgs.legacyPackages.${system});
     in
     {
-      # `nix develop` gives a shell with everything `make build` needs.
+      # `nix develop` gives a shell with everything `just build` needs.
       devShells = forAllSystems (pkgs: {
         default = pkgs.mkShell {
           packages = [
             pkgs.dart-sass
-            pkgs.gnumake
+            pkgs.just
             pkgs.prettier
           ];
         };
@@ -34,10 +34,10 @@
           src = ./.;
           nativeBuildInputs = [
             pkgs.dart-sass
-            pkgs.gnumake
+            pkgs.just
           ];
           buildPhase = ''
-            make build
+            just build
           '';
           installPhase = ''
             mkdir -p $out

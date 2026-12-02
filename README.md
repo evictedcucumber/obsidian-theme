@@ -78,14 +78,14 @@ Add these to a note's `cssclasses` property.
 Build the theme and copy it into a vault:
 
 ```bash
-make install VAULT="/path/to/vault"
+just install "/path/to/vault"
 ```
 
-This writes `.obsidian/themes/AnuPpuccin Dracula/`. You can put `VAULT := ...` in an untracked `local.mk` instead of passing it each time. Then select **AnuPpuccin Dracula** under Settings → Appearance.
+This writes `.obsidian/themes/AnuPpuccin Dracula/`. You can put `export VAULT := "/path/to/vault"` in an untracked `local.just` instead of passing it each time. Then select **AnuPpuccin Dracula** under Settings → Appearance.
 
 ## Building
 
-With Nix, `nix develop` gives a shell with Dart Sass and make (`make build` writes `theme.css`), and `nix build` puts `theme.css` and `manifest.json` in `./result`. Without Nix, install [Dart Sass](https://sass-lang.com/dart-sass) and run `make build`.
+With Nix, `nix develop` gives a shell with Dart Sass and just (`just build` writes `theme.css`), and `nix build` puts `theme.css` and `manifest.json` in `./result`. Without Nix, install [Dart Sass](https://sass-lang.com/dart-sass) and [just](https://just.systems) and run `just build`.
 
 Sources are in `src/` (entry point `src/base.scss`). `theme.css` is the compiled output and is committed.
 
