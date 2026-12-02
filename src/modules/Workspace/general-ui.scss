@@ -13,16 +13,6 @@
     background-color: rgb(var(--ctp-crust));
 }
 
-/*-Banners are always sharp-*/
-.obsidian-banner-wrapper .obsidian-banner .banner-image.banner-image.banner-image.banner-image {
-    border-radius: 0px;
-}
-
-/*-Padding for banner pages-*/
-.obsidian-banner-wrapper .metadata-container {
-    margin-top: 20px;
-}
-
 /*-Disable scrollbars-*/
 :root *::-webkit-scrollbar {
     display: none;

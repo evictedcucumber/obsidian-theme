@@ -39,10 +39,6 @@
         --titlebar-background: var(--card-background-color);
     }
 
-    .workspace-tabs.mod-top:has(.obsidian-banner-wrapper) {
-        --file-header-border: none;
-    }
-
     &.is-focused {
 
         &,

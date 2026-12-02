@@ -44,13 +44,6 @@ body {
     }
 }
 
-//dataview table
-table.dataview.table-view-table {
-    >tbody>tr:hover {
-        background-color: rgba(var(--ctp-surface1), 0.1) !important; //!important needed since dataview uses the same
-    }
-}
-
 $table-styling: th-highlight, row-alt, col-alt, full, checkered;
 
 @mixin styling($style) {
