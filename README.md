@@ -10,7 +10,7 @@ Text and interface use Inter and code uses OpenMono, if installed. Obsidian's ow
 nix develop -c just build
 ```
 
-This compiles `src/base.scss` to `theme.css`, which is committed. Without Nix, install [Dart Sass](https://sass-lang.com/dart-sass) and [just](https://just.systems) and run `just build`.
+This compiles `src/base.scss` to `theme.css`, which is committed. With [direnv](https://direnv.net), run `direnv allow` once to load the dev shell automatically, then use `just build`. Without Nix, install [Dart Sass](https://sass-lang.com/dart-sass) and [just](https://just.systems) and run `just build`.
 
 `nix build` puts `theme.css` and `manifest.json` in `./result`.
 
