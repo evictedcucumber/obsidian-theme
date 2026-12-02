@@ -7,7 +7,7 @@ Unlike upstream, this fork has **no Style Settings options**. The settings it us
 ## What's built in
 
 - **Palette:** Dracula, with Dracula purple as the accent.
-- **Fonts:** Inter for text and interface, JetBrains Mono (Nerd Font if installed) for code. Install the fonts locally; Obsidian's own font settings still override them.
+- **Fonts:** Inter for text and interface, OpenMono (Nerd Font variant if installed) for code. Install the fonts locally; Obsidian's own font settings still override them.
 - **Layout:** card layout with shadows, card-style file browser and actions, hidden borders, animated safari-style tabs, auto-hiding title bar, hidden scrollbars.
 - **Editor & markdown:**
   - active line highlight
