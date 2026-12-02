@@ -1,4 +1,4 @@
-# AnuPpuccin Dracula
+# Custom Dracula
 
 My personal, dark-only [Obsidian](https://obsidian.md) theme: a modified fork of [AnuPpuccin](https://github.com/AnubisNekhet/AnuPpuccin) by Anubis, fixed to the [Dracula](https://draculatheme.com) palette. It needs Obsidian 1.15 or later and has no Style Settings options.
 
@@ -20,7 +20,7 @@ This compiles `src/base.scss` to `theme.css`, which is committed. Without Nix, i
 nix develop -c just install "/path/to/vault"
 ```
 
-This builds the theme and copies it to `.obsidian/themes/AnuPpuccin Dracula/` in the vault. Then select **AnuPpuccin Dracula** under Settings → Appearance.
+This builds the theme and copies it to `.obsidian/themes/Custom Dracula/` in the vault. Then select **Custom Dracula** under Settings → Appearance.
 
 To skip the path, put `export VAULT := "/path/to/vault"` in an untracked `local.just`.
 

@@ -1,5 +1,5 @@
 {
-  description = "AnuPpuccin Obsidian theme";
+  description = "Custom Dracula Obsidian theme";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
@@ -29,7 +29,7 @@
       # `nix build` compiles theme.css into ./result.
       packages = forAllSystems (pkgs: {
         default = pkgs.stdenvNoCC.mkDerivation {
-          pname = "anuppuccin";
+          pname = "custom-dracula";
           version = (builtins.fromJSON (builtins.readFile ./manifest.json)).version;
           src = ./.;
           nativeBuildInputs = [
