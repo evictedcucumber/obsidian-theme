@@ -1,4 +1,4 @@
-// inline math (math blocks can be span if they are in a callout)
+// Math blocks inside callouts render as spans, so this also matches them
 body span.math:not(.math-block) {
     color: rgb(var(--ctp-sky));
 }

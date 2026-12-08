@@ -1,14 +1,5 @@
-/*---------------------------------------------------------------
-* DIAGRAMS (Dracula)
-*
-* Since 1.15 Obsidian draws Mermaid code blocks with Pele, which emits
-* an inline <svg class="pele"> and reads its colours from --pele-*
-* custom properties. Obsidian sets those on .mermaid from its public
-* --mermaid-* variables, so those are the ones a theme has to set.
-*
-* Variables left out here keep Obsidian's default, which already
-* follows the theme: background, title/heading/bold weights and fonts.
-*---------------------------------------------------------------*/
+// Obsidian 1.15 colours Mermaid via --mermaid-* variables.
+// Unset ones follow the theme.
 body {
     --mermaid-text-color: rgb(var(--ctp-text));
     --mermaid-muted-color: rgb(var(--ctp-subtext0));

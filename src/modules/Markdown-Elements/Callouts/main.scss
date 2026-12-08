@@ -1,29 +1,25 @@
-/*----------------CALLOUTS-------------------*/
 .callout:not([data-callout-metadata*="revert"]) {
-    //targets callouts that dont have revert metadata
     --callout-blend-mode: normal;
 
     >.callout-title>.callout-title-inner {
-        flex-grow: 0; //fold position
+        flex-grow: 0; // Keeps the fold icon next to the title
     }
 
     &:not(.is-collapsible) {
 
-        //targets callout that dont have revert metadata and are not collapsible
         >.callout-title .callout-title-inner {
-            font-weight: 500; //lighter font weight for callout title
+            font-weight: 500;
         }
     }
 
     .callout-title {
-        //set bold and italic colors to text color
         --bold-color: currentColor;
         --italic-color: currentColor;
     }
 }
 
 .callout[data-callout-metadata*="revert"] {
-    //reverts back to vanilla for callouts with revert tag
+    // `[!type|revert]` callouts keep Obsidian's default padding
     --callout-padding: var(--size-4-3) var(--size-4-3) var(--size-4-3) var(--size-4-6);
     --callout-title-padding: 0;
     --callout-content-padding: 0;

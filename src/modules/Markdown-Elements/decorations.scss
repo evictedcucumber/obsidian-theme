@@ -1,11 +1,9 @@
-/*-Decorations for bold and italics-*/
 body {
     --italic-color: rgb(var(--ctp-yellow));
     --bold-color: rgb(var(--ctp-peach));
     --text-highlight-bg: rgba(var(--ctp-yellow), 0.2);
 }
 
-// Internal links have no underline
 .markdown-rendered .internal-link {
 
     &:hover,
@@ -28,7 +26,7 @@ body {
     --link-decoration-active: none;
 }
 
-// Editor colors follow the same color as in reading mode
+// Match reading-view colours
 .cm-s-obsidian span {
 
     &.cm-formatting-strong,
@@ -42,7 +40,6 @@ body {
     }
 }
 
-/*-Footnote-*/
 sup[data-footnote-id] {
     font-size: var(--font-smallest);
 }

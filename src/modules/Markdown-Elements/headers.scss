@@ -1,14 +1,10 @@
 @use "sass:list";
 
-/*--------------HEADERS----------------*/
-
-// Fix fold indicators of headings in edit mode when using em font sizes (match reading mode)
+// Fold indicators of em-sized headings in edit mode match reading mode
 .markdown-source-view.mod-cm6 .cm-fold-indicator .collapse-indicator {
     margin-left: -22px;
     padding: 0px 6px;
 }
-
-// Custom header font
 
 $header-colors: "mauve", "pink", "sky", "green", "peach", "yellow";
 
@@ -27,7 +23,6 @@ $header-colors: "mauve", "pink", "sky", "green", "peach", "yellow";
     }
 }
 
-// h1 divider, coloured like the heading
 body {
 
     .markdown-rendered h1,
@@ -37,7 +32,7 @@ body {
     }
 }
 
-// Source editor recolor application
+// Heading spacing in the editor and reading view
 @for $i from 1 through 6 {
     body {
 

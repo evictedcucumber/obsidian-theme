@@ -1,21 +1,5 @@
-/*---------------------------------------------------------------
-* CODE SYNTAX HIGHLIGHTING (Dracula spec)
-*
-* Obsidian highlights code with Prism in reading view (.token.*) and
-* CodeMirror in the editor (.cm-*), funnelling both through a handful
-* of --code-* variables. Those set the broad Dracula mapping below;
-* the rules after them split out the token types Obsidian groups
-* together but Dracula colours differently.
-*
-*   keywords, storage, operators, tags   pink
-*   functions, attribute names            green
-*   strings                               yellow
-*   numbers, booleans, constants          purple
-*   classes, types, built-ins             cyan
-*   parameters                            orange italic
-*   comments                              #6272A4
-*   variables, properties, punctuation    foreground
-*---------------------------------------------------------------*/
+// Reading view uses Prism (.token.*), the editor CodeMirror (.cm-*); both read the --code-* variables.
+// The rules after them split out token types Obsidian groups together.
 body {
     --code-normal: rgb(var(--ctp-text));
     --code-comment: rgb(var(--ctp-overlay0));
