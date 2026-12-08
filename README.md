@@ -2,7 +2,7 @@
 
 My personal, dark-only [Obsidian](https://obsidian.md) theme: a modified fork of [AnuPpuccin](https://github.com/AnubisNekhet/AnuPpuccin) by Anubis, fixed to the [Dracula](https://draculatheme.com) palette. It needs Obsidian 1.15 or later and has no Style Settings options.
 
-Text and interface use Inter and code uses OpenMono, if installed. Obsidian's own font settings override both.
+Text and interface use Inter and code uses OpenMono, if installed. Obsidian's interface and code font settings override them; its text font setting doesn't apply in notes.
 
 ## Build
 
