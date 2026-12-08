@@ -17,7 +17,6 @@
       forAllSystems = f: nixpkgs.lib.genAttrs systems (system: f nixpkgs.legacyPackages.${system});
     in
     {
-      # `nix develop` gives a shell with everything `just build` needs.
       devShells = forAllSystems (pkgs: {
         default = pkgs.mkShell {
           packages = [
@@ -28,7 +27,6 @@
         };
       });
 
-      # `nix build` compiles theme.css into ./result.
       packages = forAllSystems (pkgs: {
         default = pkgs.stdenvNoCC.mkDerivation {
           pname = "custom-dracula";
