@@ -1,12 +1,3 @@
-/*---------------------------------------------------------------
-* RAIBOW FOLDER VARIABLE
-
-* --rainbow-folder-color is a raw rgb variable whose value
-* is cycled per child folder in a folder tree.
-* Applying "inherit" to every child folder excluding first-order
-* child folders results in folders "inheriting" their parent
-* folder colors.
-*---------------------------------------------------------------*/
 .nav-folder-children>.nav-folder,
 .nav-files-container>div>.nav-folder,
 [data-type="bookmarks"] .tree-item {

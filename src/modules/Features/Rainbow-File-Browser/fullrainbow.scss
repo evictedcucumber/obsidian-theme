@@ -1,10 +1,3 @@
-/*---------------------------------------------------------------
-* FULL RAINBOW STYLE
-*
-* Each top-level folder keeps its colour as a solid title bar, while
-* its contents sit on the sidebar background with a light tint of that
-* colour, so file names stay readable on the saturated Dracula palette.
-*---------------------------------------------------------------*/
 body {
     .nav-files-container>div>.nav-folder {
         // Resolved here so nested folders (which cycle their own
@@ -16,7 +9,6 @@ body {
         margin-bottom: 2px;
         border-radius: 5px;
 
-        // Solid colour bar with dark text for the folder itself
         >.nav-folder-title {
             background-color: var(--rainbow-color);
             border-radius: 5px;
@@ -31,7 +23,6 @@ body {
             }
         }
 
-        // Contents: normal text, icons and guides in the folder colour
         .nav-folder-children {
             border-color: color-mix(in srgb, var(--rainbow-color) 45%, transparent);
 
@@ -69,12 +60,10 @@ body {
         }
     }
 
-    //Hide scrollbars and allow horizontal scrolling
     .nav-file {
         overflow-y: hidden;
     }
 
-    //Renaming files
     .nav-file-title-content.is-being-renamed,
     .nav-folder-title-content.is-being-renamed {
         cursor: text;
@@ -110,7 +99,6 @@ body {
         }
     }
 
-    // Disable shadows
     .workspace-leaf.mod-active .nav-folder.has-focus> {
 
         .nav-file-title,
