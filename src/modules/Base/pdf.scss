@@ -1,4 +1,4 @@
-/* PDF Blending */
+/* Invert light PDF pages to fit the dark theme */
 body.theme-dark {
     --pdf-background: var(--background-secondary);
     --pdf-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1), 0 2px 8px transparent;
@@ -20,7 +20,6 @@ body.theme-dark {
     }
 }
 
-/* Give accent to selected text */
 .textLayer ::selection {
     background: var(--color-accent);
 }

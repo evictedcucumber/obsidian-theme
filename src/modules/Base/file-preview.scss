@@ -1,10 +1,8 @@
-/* FILE PREVIEW MARGINS */
 body .markdown-preview-section {
     width: var(--anp-preview-width-pct);
     margin: 0 auto;
 }
 
-/* HIGHLIGHTS */
 .markdown-rendered .search-highlight>div {
     box-shadow: none;
     opacity: 0.3;
@@ -26,7 +24,6 @@ body .markdown-preview-section {
     border-radius: 2px;
 }
 
-/* FONT WEIGHTS */
 .markdown-preview-view {
     font-weight: normal;
 }

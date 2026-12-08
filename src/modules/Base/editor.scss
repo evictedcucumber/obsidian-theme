@@ -1,11 +1,9 @@
-/*-Highlight current line-*/
 body .markdown-source-view {
     .cm-active.cm-line {
         background-color: rgba(var(--ctp-surface1), 0.4);
     }
 }
 
-/*-Custom editor font-*/
 .markdown-source-view:not(.is-live-preview) {
     --font-text: var(--font-text-theme), var(--font-interface);
     --h1-font: var(--font-text, inherit);
@@ -24,17 +22,15 @@ body .markdown-source-view {
     --font-text: var(--font-text-theme), var(--font-interface);
 }
 
-/*-Highlighted gutter number-*/
 .cm-lineNumbers .cm-gutterElement.cm-active {
     color: var(--interactive-accent);
 }
 
-/*-ZWSP Highlight-*/
+/* Show zero-width spaces */
 .ͼ2 .cm-specialChar {
     color: rgb(var(--ctp-red));
 }
 
-/*-Block edit button-*/
 .markdown-source-view.mod-cm6 .edit-block-button {
     background-color: var(--background-secondary);
     cursor: pointer;
@@ -53,7 +49,6 @@ body .markdown-source-view {
     opacity: 1;
 }
 
-/*-Vim Terminal-*/
 .ͼ2 .cm-panels-bottom {
     border-top: 1px solid rgb(var(--ctp-surface1));
 
