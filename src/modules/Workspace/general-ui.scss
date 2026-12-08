@@ -1,19 +1,15 @@
-/*-Slider checkboxes-*/
 .checkbox-container.is-enabled:after {
     background-color: var(--background-primary);
 }
 
-/*-Notices-*/
 .notice {
     color: rgb(var(--ctp-text));
 }
 
-/*-Recolor copy code button-*/
 .markdown-rendered button.copy-code-button {
     background-color: rgb(var(--ctp-crust));
 }
 
-/*-Disable scrollbars-*/
 :root *::-webkit-scrollbar {
     display: none;
 }
@@ -24,7 +20,6 @@
     scrollbar-width: none;
 }
 
-/*-Smoother popover transition-*/
 .popover.hover-popover.is-loaded {
     animation: fade .2s;
 }
@@ -34,12 +29,10 @@
     --icon-color-hover: var(--text-faint);
 }
 
-/*-Recolor tooltips-*/
 .tooltip {
     color: var(--text-normal);
 }
 
-/*-Tab icons-*/
 .mod-left-split .workspace-tab-header.has-active-menu,
 .mod-right-split .workspace-tab-header.has-active-menu,
 .mod-left-split .workspace-tab-header.is-active,
@@ -60,7 +53,6 @@
     background-color: var(--tab-container-background);
 }
 
-/* Align file extension labels to the right in sidebar */
 .nav-file-title-content {
     flex-grow: var(--anp-file-label-align);
 }
@@ -69,27 +61,22 @@
     flex-grow: 1;
 }
 
-/* Inline title visibility */
 .inline-title {
     display: block;
 }
 
-/* Search page hover item fix */
 .search-result-file-match:hover {
     background-color: var(--background-modifier-hover);
 }
 
-// Fix ribbon icon drag backgrounds
 :root .drag-ghost-hidden:before {
     background-color: rgba(var(--ctp-accent), 0.3)
 }
 
-/*-Suggestion selected item bg fix-*/
 .suggestion-item.is-selected {
     background-color: rgba(var(--ctp-text), 0.075);
 }
 
-/*-Side dock Ribbon border fix-*/
 .side-dock-ribbon,
 .workspace-ribbon.mod-primary:before {
     border: none;
