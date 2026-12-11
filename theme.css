@@ -12,7 +12,6 @@ of my code, please credit my theme in your CSS file, and specify
 
             https://www.buymeacoffee.com/anubisnekhet
 *===============================================================*/
-/*------------------Defining Colorscheme-------------------*/
 body {
   --ctp-rosewater: 246, 201, 153;
   --ctp-flamingo: 245, 189, 166;
@@ -42,15 +41,10 @@ body {
   --ctp-crust: 25, 26, 33;
 }
 
-/*------------------Selecting Accents-------------------*/
 body {
   --ctp-accent: var(--ctp-mauve);
-  --anp-bold-color: var(--ctp-peach);
-  --anp-italic-color: var(--ctp-yellow);
-  --anp-highlight-color: var(--ctp-yellow);
 }
 
-/*------------------Actual Configs--------------------*/
 .theme-dark {
   --color-accent: rgb(var(--ctp-accent));
   --color-accent-1: rgb(var(--ctp-accent));
@@ -58,8 +52,6 @@ body {
   --text-selection: rgba(var(--ctp-accent), 0.25);
   --text-accent: rgb(var(--ctp-accent));
   --text-accent-hover: rgb(var(--ctp-accent));
-  --text-highlight-bg: rgba(var(--ctp-accent), 0.4);
-  --text-highlight-bg-active: rgba(var(--ctp-accent), 0.6);
   --interactive-accent: rgb(var(--ctp-accent));
   --interactive-accent-rgb: var(--ctp-accent);
   --interactive-accent-hover: rgb(var(--ctp-accent));
@@ -73,7 +65,6 @@ body {
   --tag-border-color-hover: rgba(var(--ctp-accent), 0.15);
   --nav-item-background-selected: rgba(var(--ctp-accent), 0.2);
   --heading-formatting: rgb(var(--ctp-accent));
-  --icon-color-focused: rgb(var(--ctp-accent));
 }
 
 .theme-dark {
@@ -137,9 +128,9 @@ body {
   --background-modifier-message: rgba(var(--ctp-crust), 0.9);
   --modal-border-color: rgb(var(--ctp-surface0));
   --text-normal: rgb(var(--ctp-text));
-  --text-muted: rgb(var(--ctp-overlay2));
-  --text-muted-rgb: var(--ctp-overlay2);
-  --text-faint: rgb(var(--ctp-subtext0));
+  --text-muted: rgb(var(--ctp-subtext0));
+  --text-muted-rgb: var(--ctp-subtext0);
+  --text-faint: rgb(var(--ctp-overlay2));
   --text-error: rgb(var(--ctp-red));
   --text-error-hover: rgba(var(--ctp-red), 0.8);
   --text-success: rgb(var(--ctp-green));
@@ -147,17 +138,13 @@ body {
   --interactive-normal: rgb(var(--ctp-surface0));
   --interactive-hover: rgb(var(--ctp-surface1));
   --interactive-success: rgb(var(--ctp-green));
-  --workspace-background-translucent: rgba(var(--ctp-crust), 0.6);
   --blockquote-background-color: rgba(var(--ctp-crust), 0.5);
-  --width-image-gallery: 200px;
-  --min-width-image: 50%;
-  --max-width-image: 90%;
   --drag-ghost-background: rgb(var(--ctp-text));
   --drag-ghost-text-color: rgb(var(--ctp-crust));
   --nav-indentation-guide-color: rgb(var(--ctp-overlay0));
   --titlebar-text-color-focused: var(--color-accent);
   --callout-title-padding: var(--size-4-2);
-  --table-border-width: var(--anp-table-thickness, 1px);
+  --table-border-width: 1px;
   --table-border-color: rgb(var(--ctp-overlay0));
   --anp-table-grid-color: color-mix(in srgb, rgb(var(--ctp-overlay0)) 45%, transparent);
   --anp-table-header-background: rgb(var(--ctp-surface1));
@@ -181,52 +168,29 @@ body {
   --background-modifier-border-focus: rgb(var(--ctp-surface2));
   --anp-speech-bubble-opacity: 0.9;
   --background-modifier-cover: rgba(var(--ctp-mantle), 0.4);
-}
-.theme-dark.theme-dark {
   --canvas-color: rgb(var(--ctp-overlay0));
 }
 
 body {
-  --anp-rainbow-folder-border-opacity: 1;
-  --anp-rainbow-folder-collapse-border-custom: #00000044;
   --anp-preview-width-pct: 95%;
-  --anp-preview-width-max: 800px;
   --anp-header-margin-value: 4px;
   --list-indent: 1em;
-  --anp-file-label-align: 1;
   --font-text-theme: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-interface-theme: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-monospace-theme: "OpenMono Nerd", "OpenMono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  --tab-stacked-pane-width: calc(var(--anp-tab-stacked-pane-width, 1) * var(--file-line-width));
-  --anp-table-width-pct: 100%;
+  --tab-stacked-pane-width: var(--file-line-width);
   --code-background: var(--background-secondary-alt);
-  --canvas-color: rgb(var(--ctp-overlay2));
-  --card-background-color: rgb(var(--ctp-crust));
-  --card-foreground-color: rgb(var(--ctp-base));
-  --tab-inactive-color: rgb(var(--ctp-mantle));
   --callout-padding: 0;
-  --callout-title-padding: var(--size-4-2);
   --callout-content-padding: var(--size-4-2);
-  --background-modifier-active: hsla(var(--color-accent-hsl), 0.1);
-  --pdf-background: var(--background-primary);
   --pdf-dark-opacity: 1;
-  --pdf-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15), 0 2px 8px transparent;
   --pdf-sidebar-background: var(--background-primary);
-  --pdf-thumbnail-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15), 0 2px 8px transparent;
 }
 
-/*===============================================================
-* CORE
-*===============================================================*/
-/*======== EDITOR ===============*/
-/*-Highlight current line-*/
 body .markdown-source-view .cm-active.cm-line {
   background-color: rgba(var(--ctp-surface1), 0.4);
 }
 
-/*-Custom editor font-*/
 .markdown-source-view:not(.is-live-preview) {
-  --font-text: var(--font-text-theme), var(--font-interface);
   --h1-font: var(--font-text, inherit);
   --h2-font: var(--font-text, inherit);
   --h3-font: var(--font-text, inherit);
@@ -235,113 +199,53 @@ body .markdown-source-view .cm-active.cm-line {
   --h6-font: var(--font-text, inherit);
 }
 
-.markdown-source-view.is-live-preview {
-  --font-text: var(--font-text-theme), var(--font-interface);
-}
-
-.markdown-preview-view {
-  --font-text: var(--font-text-theme), var(--font-interface);
-}
-
-/*-Highlighted gutter number-*/
 .cm-lineNumbers .cm-gutterElement.cm-active {
   color: var(--interactive-accent);
 }
 
-/*-ZWSP Highlight-*/
-.ͼ2 .cm-specialChar {
+/* Show zero-width spaces */
+.markdown-source-view .cm-specialChar {
   color: rgb(var(--ctp-red));
 }
 
-/*-Block edit button-*/
 .markdown-source-view.mod-cm6 .edit-block-button {
   background-color: var(--background-secondary);
   cursor: pointer;
-  border: 1px solid var(--background-modifer-border);
+  border: 1px solid var(--background-modifier-border);
 }
 .markdown-source-view.mod-cm6 .edit-block-button:hover {
-  background-color: var(--background-secondary);
   background-color: var(--background-secondary);
   opacity: 1;
 }
 
 .markdown-source-view.mod-cm6 .cm-embed-block:hover .edit-block-button:hover {
   background-color: var(--background-secondary);
-  border: 1px solid var(--background-modifer-border);
+  border: 1px solid var(--background-modifier-border);
   opacity: 1;
 }
 
-/*-Vim Terminal-*/
-.ͼ2 .cm-panels-bottom {
+.markdown-source-view .cm-panels-bottom {
   border-top: 1px solid rgb(var(--ctp-surface1));
 }
-.ͼ2 .cm-panels-bottom input:hover, .ͼ2 .cm-panels-bottom input:focus, .ͼ2 .cm-panels-bottom input:focus-visible {
-  border: none;
-  box-shadow: none;
-}
-.ͼ2 .cm-panels-bottom input {
+.markdown-source-view .cm-panels-bottom input {
   background-color: transparent;
   font-family: var(--font-monospace);
   width: 100%;
 }
+.markdown-source-view .cm-panels-bottom input:hover, .markdown-source-view .cm-panels-bottom input:focus, .markdown-source-view .cm-panels-bottom input:focus-visible {
+  border: none;
+  box-shadow: none;
+}
 
-.ͼp .cm-vim-panel {
+.markdown-source-view .cm-vim-panel {
   font-family: var(--font-monospace);
 }
 
-/*======== CURSOR MODS ==========*/
-.workspace-tab-header,
-.clickable-icon,
-.dropdown,
-.checkbox-container,
-input.slider,
-.task-list-item-checkbox,
-.vertical-tab-nav-item,
-.nav-folder-title,
-.nav-file-title,
-.tree-item,
-.tree-item-self.is-clickable,
-.workspace-tab-header-status-icon,
-.workspace-tab-header-inner-close-button,
-.CodeMirror-foldmarker,
-.CodeMirror-foldgutter-open,
-.CodeMirror-foldgutter-folded,
-.markdown-source-view.mod-cm6 .edit-block-button,
-.empty-state-action,
-.setting-hotkey-icon,
-.setting-add-hotkey-button,
-.setting-restore-hotkey-button,
-.spellchecker-dictionary-remove-button,
-.community-item,
-.status-bar-item.mod-clickable,
-.titlebar-button,
-.button,
-.metadata-container .metadata-properties-heading,
-.card.u-clickable,
-.list-item-part.clickable-icon,
-.u-clickable,
-.document-search-close-button,
-.markdown-preview-view .collapse-indicator,
-.markdown-source-view.mod-cm6 .cm-fold-indicator .collapse-indicator,
-.input[type=color],
-.menu-item,
-.modal-checkbox-label,
-.view-header-breadcrumb,
-.nav-action-button,
-.tree-item-inner,
-.callout.is-collapsible .callout-title,
-.modal-close-button {
-  cursor: var(--cursor);
-}
-
-/*======== FILE PREVIEW =========*/
-/* FILE PREVIEW MARGINS */
 body .markdown-preview-section {
   width: var(--anp-preview-width-pct);
   margin: 0 auto;
 }
 
-/* HIGHLIGHTS */
 .markdown-rendered .search-highlight > div {
   box-shadow: none;
   opacity: 0.3;
@@ -356,14 +260,6 @@ body .markdown-preview-section {
   opacity: 1;
 }
 
-.cm-s-obsidian span.obsidian-search-match-highlight {
-  box-shadow: 0 0 0px 2px rgba(var(--ctp-yellow), 0.5);
-  background-color: rgba(var(--ctp-yellow), 0.2);
-  mix-blend-mode: var(--highlight-mix-blend-mode);
-  border-radius: 2px;
-}
-
-/* FONT WEIGHTS */
 .markdown-preview-view {
   font-weight: normal;
 }
@@ -376,17 +272,11 @@ body .markdown-preview-section {
   font-weight: normal;
 }
 
-/*======== GRAPH ================*/
-.workspace-split:not(.mod-root) .graph-controls.is-close,
 .workspace-split:not(.mod-root) .graph-controls,
-.workspace-split:not(.mod-root) .graph-controls:not(.is-close),
-.workspace-leaf .graph-controls.is-close,
-.workspace-leaf .graph-controls,
-.workspace-leaf .graph-controls:not(.is-close) {
+.workspace-leaf .graph-controls {
   background-color: rgb(var(--ctp-mantle));
 }
 
-/*======== RTL ==================*/
 .markdown-rendered.rtl .list-bullet {
   float: right;
   margin-right: -12px;
@@ -401,77 +291,17 @@ body .markdown-preview-section {
   margin-right: -22px;
 }
 
-/*======== PRINT ================*/
-body .print.theme-dark {
-  --ctp-crust: inherit;
-  --ctp-mantle: inherit;
-  --ctp-base: inherit;
-  --ctp-surface0: inherit;
-  --ctp-surface1: inherit;
-  --ctp-surface2: inherit;
-  --ctp-overlay0: inherit;
-  --ctp-overlay1: inherit;
-  --ctp-overlay2: inherit;
-  --ctp-subtext0: inherit;
-  --ctp-subtext1: inherit;
-  --ctp-text: inherit;
-  --ctp-rosewater: inherit;
-  --ctp-flamingo: inherit;
-  --ctp-red: inherit;
-  --ctp-maroon: inherit;
-  --ctp-mauve: inherit;
-  --ctp-pink: inherit;
-  --ctp-peach: inherit;
-  --ctp-yellow: inherit;
-  --ctp-green: inherit;
-  --ctp-teal: inherit;
-  --ctp-sky: inherit;
-  --ctp-sapphire: inherit;
-  --ctp-blue: inherit;
-  --ctp-lavender: inherit;
-}
-
 @media print {
-  body .print {
-    --ctp-crust: inherit;
-    --ctp-mantle: inherit;
-    --ctp-base: inherit;
-    --ctp-surface0: inherit;
-    --ctp-surface1: inherit;
-    --ctp-surface2: inherit;
-    --ctp-overlay0: inherit;
-    --ctp-overlay1: inherit;
-    --ctp-overlay2: inherit;
-    --ctp-subtext0: inherit;
-    --ctp-subtext1: inherit;
-    --ctp-text: inherit;
-    --ctp-rosewater: inherit;
-    --ctp-flamingo: inherit;
-    --ctp-red: inherit;
-    --ctp-maroon: inherit;
-    --ctp-mauve: inherit;
-    --ctp-pink: inherit;
-    --ctp-peach: inherit;
-    --ctp-yellow: inherit;
-    --ctp-green: inherit;
-    --ctp-teal: inherit;
-    --ctp-sky: inherit;
-    --ctp-sapphire: inherit;
-    --ctp-blue: inherit;
-    --ctp-lavender: inherit;
-  }
   body .print,
   body,
-  body .markdown-rendered,
-  :root {
+  body .markdown-rendered {
     background-color: rgb(var(--ctp-base));
   }
   body .print .markdown-preview-view {
     color: rgb(var(--ctp-text));
   }
 }
-/*======== PDF ==================*/
-/* PDF Blending */
+/* Invert light PDF pages to fit the dark theme */
 body.theme-dark {
   --pdf-background: var(--background-secondary);
   --pdf-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1), 0 2px 8px transparent;
@@ -490,26 +320,18 @@ body.theme-dark .pdf-viewer .page {
   border-color: var(--pdf-background);
 }
 
-/* Give accent to selected text */
 .textLayer ::selection {
-  background: var(--color-accent);
+  background: var(--text-selection);
 }
 
 .canvas-card-menu {
   box-shadow: none;
   border: 1px solid var(--background-modifier-border);
-  background-color: var(--background-secondary);
-}
-.canvas-card-menu .canvas-card-menu-button svg {
-  fill: var(--background-secondary);
 }
 .canvas-card-menu .canvas-card-menu-button:hover {
   color: var(--text-normal);
 }
 
-.canvas-controls button {
-  background-color: var(--background-secondary);
-}
 .canvas-controls button:hover {
   filter: brightness(95%);
 }
@@ -548,22 +370,18 @@ body.theme-dark .pdf-viewer .page {
   background: rgba(var(--ctp-accent), 0.1);
 }
 
-/*-Slider checkboxes-*/
 .checkbox-container.is-enabled:after {
   background-color: var(--background-primary);
 }
 
-/*-Notices-*/
 .notice {
   color: rgb(var(--ctp-text));
 }
 
-/*-Recolor copy code button-*/
 .markdown-rendered button.copy-code-button {
   background-color: rgb(var(--ctp-crust));
 }
 
-/*-Disable scrollbars-*/
 :root *::-webkit-scrollbar {
   display: none;
 }
@@ -573,7 +391,6 @@ body.theme-dark .pdf-viewer .page {
   scrollbar-width: none;
 }
 
-/*-Smoother popover transition-*/
 .popover.hover-popover.is-loaded {
   animation: fade 0.2s;
 }
@@ -583,12 +400,10 @@ body.theme-dark .pdf-viewer .page {
   --icon-color-hover: var(--text-faint);
 }
 
-/*-Recolor tooltips-*/
 .tooltip {
   color: var(--text-normal);
 }
 
-/*-Tab icons-*/
 .mod-left-split .workspace-tab-header.has-active-menu,
 .mod-right-split .workspace-tab-header.has-active-menu,
 .mod-left-split .workspace-tab-header.is-active,
@@ -609,21 +424,18 @@ body.theme-dark .pdf-viewer .page {
   background-color: var(--tab-container-background);
 }
 
-/* Align file extension labels to the right in sidebar */
 .nav-file-title-content {
-  flex-grow: var(--anp-file-label-align);
+  flex-grow: 1;
 }
 
 .nav-folder-title-content {
   flex-grow: 1;
 }
 
-/* Inline title visibility */
 .inline-title {
   display: block;
 }
 
-/* Search page hover item fix */
 .search-result-file-match:hover {
   background-color: var(--background-modifier-hover);
 }
@@ -632,12 +444,10 @@ body.theme-dark .pdf-viewer .page {
   background-color: rgba(var(--ctp-accent), 0.3);
 }
 
-/*-Suggestion selected item bg fix-*/
 .suggestion-item.is-selected {
   background-color: rgba(var(--ctp-text), 0.075);
 }
 
-/*-Side dock Ribbon border fix-*/
 .side-dock-ribbon,
 .workspace-ribbon.mod-primary:before {
   border: none;
@@ -669,25 +479,17 @@ body.theme-dark .pdf-viewer .page {
   --h6-color: var(--text-normal);
 }
 
-body {
-  --tab-stacked-header-width: 40px;
-}
-
 :root .workspace .mod-root .workspace-tabs.mod-stacked .workspace-tab-container .workspace-leaf {
   background-color: var(--background-primary);
 }
 
-body.is-translucent {
-  background-color: transparent;
-  --workspace-background-translucent: rgba(var(--ctp-crust), 0.15);
-}
-
 .is-translucent:not(.is-fullscreen) {
+  --workspace-background-translucent: rgba(var(--ctp-crust), 0.15);
+  background-color: transparent;
   --nav-collapse-icon-color: rgba(var(--mono-rgb-100), 0.3);
   --nav-collapse-icon-color-collapsed: rgba(var(--mono-rgb-100), 0.3);
   --divider-color: rgba(var(--ctp-surface0), 0.15);
 }
-
 .is-translucent:not(.is-fullscreen) .workspace-ribbon.mod-primary,
 .is-translucent:not(.is-fullscreen) .workspace-tabs,
 .is-translucent:not(.is-fullscreen) .mod-left-split .workspace-tab-header-container,
@@ -718,7 +520,7 @@ body.is-translucent {
   visibility: hidden;
 }
 
-:root .is-translucent {
+:root .is-translucent:not(.is-fullscreen) {
   --card-background-color: transparent;
 }
 
@@ -756,28 +558,23 @@ body.is-translucent {
 :root body:not(.is-mobile) .workspace-leaf-content .view-header-title {
   --file-header-font-size: var(--font-ui-medium);
 }
-:root body:not(.is-mobile) {
-  /**
-  * This should fix the drag/click titlebar issue.
-  * 
-  * Invisible boxes are not rendered (as if they were fully transparent),
-  * cannot be interacted with (and behave as if they had pointer-events: none),
-  * and are removed from navigation (similar to display: none).
-  * 
-  * @see: https://drafts.csswg.org/css-display/#visibility
-  */
-}
 :root body:not(.is-mobile) .workspace-leaf-content .view-header > div {
-  transition: visibility var(--title-bar-duration) var(--title-bar-delay);
-  visibility: visible;
+  opacity: 1;
+  transition: opacity var(--title-bar-duration) var(--title-bar-delay);
   z-index: 1;
 }
-:root body:not(.is-mobile) .workspace-leaf-content .view-header:not(:hover, :focus-within) > div {
-  visibility: hidden;
+@media (hover: hover) {
+  :root body:not(.is-mobile) .workspace-leaf-content .view-header:not(:hover, :focus-within) > div {
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+:root body:not(.is-mobile) {
+  --header-height: 40px;
 }
 
 :root body {
-  --header-height: 40px;
   --tab-stacked-header-width: 40px;
 }
 
@@ -833,10 +630,6 @@ body.is-translucent {
 }
 
 :root .mod-root:not(.mod-left-split):not(.mod-right-split) .workspace-tabs:not(.mod-stacked) .workspace-tab-header-inner {
-  padding: 7px 8px;
-}
-
-:root .mod-root:not(.mod-left-split):not(.mod-right-split) .workspace-tabs:not(.mod-stacked) .workspace-tab-header-inner {
   padding: 0 4px 0 8px;
   transition: 400ms, background-color 150ms ease-in-out, max-width 400ms;
 }
@@ -844,10 +637,6 @@ body.is-translucent {
 :root .mod-root:not(.mod-left-split):not(.mod-right-split) .workspace-tabs:not(.mod-stacked) .workspace-tab-header-inner-close-button,
 :root .mod-root:not(.mod-left-split):not(.mod-right-split) .workspace-tabs:not(.mod-stacked) .workspace-tab-header-inner-icon {
   color: var(--text-muted);
-}
-
-:root .workspace .mod-root .workspace-tab-header-inner::after {
-  display: none;
 }
 
 :root .mod-root:not(.mod-left-split):not(.mod-right-split) .workspace-tabs:not(.mod-stacked) .workspace-tab-header.is-active {
@@ -901,7 +690,7 @@ body.is-translucent {
   --card-foreground-color: var(--background-primary);
   --divider-color: transparent;
   --tab-outline-color: transparent;
-  --divider-color-hover: var(--backgrouund-modifier-border);
+  --divider-color-hover: var(--background-modifier-border);
   --divider-width: 4px;
   --divider-width-hover: 4px;
   --tab-container-background: var(--card-background-color);
@@ -922,11 +711,6 @@ body.is-translucent {
   --ribbon-background: var(--card-background-color);
   --ribbon-background-collapsed: var(--card-background-color);
   --titlebar-background: var(--card-background-color);
-}
-:root body.is-focused,
-:root body.is-focused .sidebar-toggle-button,
-:root body.is-focused .workspace-tabs.mod-top {
-  --tab-container-background: var(--card-background-color);
 }
 :root body .mod-left-split .workspace-tabs .workspace-leaf,
 :root body .mod-right-split .workspace-tabs .workspace-leaf,
@@ -1016,8 +800,8 @@ body.is-translucent {
   padding-bottom: 10px;
 }
 :root body .workspace-drop-overlay:before {
-  width: calc(100% - 6px - 0);
-  height: calc(100% - 6px - 0);
+  width: calc(100% - 6px);
+  height: calc(100% - 6px);
   margin: auto;
 }
 
@@ -1037,12 +821,6 @@ body.is-translucent {
   background-color: var(--tab-container-background);
 }
 
-body {
-  --tab-outline-color: transparent;
-  --divider-color: transparent;
-}
-
-/*----------------CALLOUTS-------------------*/
 .callout:not([data-callout-metadata*=revert]) {
   --callout-blend-mode: normal;
 }
@@ -1099,7 +877,6 @@ body .callout:not([data-callout-metadata*=revert],
   background-color: rgb(var(--ctp-mantle));
 }
 
-/*---------------CALLOUT COLORS----------------*/
 body .callout[data-callout=note] {
   --callout-color: rgb(var(--ctp-accent));
 }
@@ -1128,7 +905,6 @@ body .callout[data-callout=quote], body .callout[data-callout=cite] {
   --callout-color: rgb(var(--ctp-overlay2));
 }
 
-/*---------------CUSTOM CALLOUTS---------------*/
 .callout[data-callout=formula] {
   --callout-color: rgb(var(--ctp-text));
   width: fit-content;
@@ -1142,7 +918,7 @@ body .callout[data-callout=quote], body .callout[data-callout=cite] {
 }
 .callout[data-callout=formula] .callout-title {
   background-color: color-mix(in srgb, var(--callout-color) 5%, transparent) !important;
-  color: var(--ctp-text);
+  color: rgb(var(--ctp-text));
 }
 .callout[data-callout=formula] .callout-content {
   background-color: transparent !important;
@@ -1152,22 +928,19 @@ body .callout[data-callout=quote], body .callout[data-callout=cite] {
   padding-inline-start: 12px;
 }
 
-/*-Blockquote spacing-*/
 .markdown-rendered blockquote {
   padding: 5px 5px 5px 10px;
 }
 
-/*-Decorations for bold and italics-*/
 body {
   --italic-color: rgb(var(--ctp-yellow));
   --bold-color: rgb(var(--ctp-peach));
-  --text-highlight-bg: rgba(var(--ctp-yellow), 0.2);
 }
 
-.markdown-rendered .internal-link:hover, .markdown-rendered .internal-link:active, .markdown-rendered .internal-link.is-unresolved:hover, .markdown-rendered .internal-link.is-unresolved {
+.markdown-rendered .internal-link {
   text-decoration-line: none;
 }
-.markdown-rendered .internal-link {
+.markdown-rendered .internal-link:hover, .markdown-rendered .internal-link:active, .markdown-rendered .internal-link.is-unresolved:hover, .markdown-rendered .internal-link.is-unresolved {
   text-decoration-line: none;
 }
 
@@ -1188,15 +961,17 @@ body {
   color: var(--italic-color);
 }
 
-/*-Footnote-*/
 sup[data-footnote-id] {
   font-size: var(--font-smallest);
 }
 
-img,
-iframe,
-video {
-  border-radius: var(--embed-corner-radius, 4px);
+.markdown-rendered img,
+.markdown-rendered iframe,
+.markdown-rendered video,
+.markdown-source-view img,
+.markdown-source-view iframe,
+.markdown-source-view video {
+  border-radius: 4px;
 }
 
 .internal-embed[alt*=seamless].markdown-embed {
@@ -1221,7 +996,6 @@ video {
   transition: opacity 0.1s;
 }
 
-/*--------------HEADERS----------------*/
 .markdown-source-view.mod-cm6 .cm-fold-indicator .collapse-indicator {
   margin-left: -22px;
   padding: 0px 6px;
@@ -1297,7 +1071,7 @@ body .HyperMD-header-1 {
   padding-block-start: var(--anp-header-margin-value);
   padding-block-end: var(--anp-header-margin-value);
 }
-body .markdown-preview-view h1 {
+body .markdown-rendered h1 {
   margin-block-start: var(--anp-header-margin-value);
   margin-block-end: var(--anp-header-margin-value);
 }
@@ -1306,7 +1080,7 @@ body .HyperMD-header-2 {
   padding-block-start: var(--anp-header-margin-value);
   padding-block-end: var(--anp-header-margin-value);
 }
-body .markdown-preview-view h2 {
+body .markdown-rendered h2 {
   margin-block-start: var(--anp-header-margin-value);
   margin-block-end: var(--anp-header-margin-value);
 }
@@ -1315,7 +1089,7 @@ body .HyperMD-header-3 {
   padding-block-start: var(--anp-header-margin-value);
   padding-block-end: var(--anp-header-margin-value);
 }
-body .markdown-preview-view h3 {
+body .markdown-rendered h3 {
   margin-block-start: var(--anp-header-margin-value);
   margin-block-end: var(--anp-header-margin-value);
 }
@@ -1324,7 +1098,7 @@ body .HyperMD-header-4 {
   padding-block-start: var(--anp-header-margin-value);
   padding-block-end: var(--anp-header-margin-value);
 }
-body .markdown-preview-view h4 {
+body .markdown-rendered h4 {
   margin-block-start: var(--anp-header-margin-value);
   margin-block-end: var(--anp-header-margin-value);
 }
@@ -1333,7 +1107,7 @@ body .HyperMD-header-5 {
   padding-block-start: var(--anp-header-margin-value);
   padding-block-end: var(--anp-header-margin-value);
 }
-body .markdown-preview-view h5 {
+body .markdown-rendered h5 {
   margin-block-start: var(--anp-header-margin-value);
   margin-block-end: var(--anp-header-margin-value);
 }
@@ -1342,7 +1116,7 @@ body .HyperMD-header-6 {
   padding-block-start: var(--anp-header-margin-value);
   padding-block-end: var(--anp-header-margin-value);
 }
-body .markdown-preview-view h6 {
+body .markdown-rendered h6 {
   margin-block-start: var(--anp-header-margin-value);
   margin-block-end: var(--anp-header-margin-value);
 }
@@ -1355,8 +1129,8 @@ body .is-live-preview .cm-line:not(.cm-active):not(.HyperMD-codeblock) .cm-comme
   display: none;
 }
 
-/*-Custom hr margins-*/
-hr {
+.markdown-rendered hr,
+.markdown-source-view hr {
   margin-block-start: 5px;
   margin-block-end: 5px;
 }
@@ -1387,143 +1161,78 @@ body .math-block {
   color: rgb(var(--ctp-mauve));
 }
 
-.math-block {
-  font-size: var(--font-size-lg);
-}
-
-.markdown-rendered.hide-metadata .metadata-container {
-  display: none !important;
-}
-
-.markdown-reading-view {
+.markdown-reading-view,
+.hide-metadata {
   --metadata-display-reading: none;
 }
 
-/*-Recolor table borders-*/
-body .markdown-preview-view:not(.cards):not(.table-disable) table,
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview),
-body .is-live-preview:not(.cards):not(.table-disable) table,
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) {
+.hide-metadata {
+  --metadata-display-editing: none;
+}
+
+body .markdown-rendered:not(.cards):not(.table-disable) table,
+body .markdown-rendered.cards:not(.table-disable) table:not(.dataview) {
+  width: 100%;
+  margin: 0;
+}
+
+.markdown-preview-view:not(.cards):not(.table-disable) table, .markdown-preview-view.cards:not(.table-disable) table:not(.dataview), .is-live-preview:not(.cards):not(.table-disable) table, .is-live-preview.cards:not(.table-disable) table:not(.dataview) {
   border: 1px solid var(--table-border-color);
 }
-body .markdown-preview-view:not(.cards):not(.table-disable) table td,
-body .markdown-preview-view:not(.cards):not(.table-disable) table th,
-body .markdown-preview-view:not(.cards):not(.table-disable) table thead tr > th:first-child,
-body .markdown-preview-view:not(.cards):not(.table-disable) table thead tr > th,
-body .markdown-preview-view:not(.cards):not(.table-disable) table thead tr > th:last-child,
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) td,
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) th,
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) thead tr > th:first-child,
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) thead tr > th,
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) thead tr > th:last-child,
-body .is-live-preview:not(.cards):not(.table-disable) table td,
-body .is-live-preview:not(.cards):not(.table-disable) table th,
-body .is-live-preview:not(.cards):not(.table-disable) table thead tr > th:first-child,
-body .is-live-preview:not(.cards):not(.table-disable) table thead tr > th,
-body .is-live-preview:not(.cards):not(.table-disable) table thead tr > th:last-child,
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) td,
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) th,
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) thead tr > th:first-child,
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) thead tr > th,
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) thead tr > th:last-child {
+.markdown-preview-view:not(.cards):not(.table-disable) table td,
+.markdown-preview-view:not(.cards):not(.table-disable) table th, .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) td,
+.markdown-preview-view.cards:not(.table-disable) table:not(.dataview) th, .is-live-preview:not(.cards):not(.table-disable) table td,
+.is-live-preview:not(.cards):not(.table-disable) table th, .is-live-preview.cards:not(.table-disable) table:not(.dataview) td,
+.is-live-preview.cards:not(.table-disable) table:not(.dataview) th {
   border: 1px solid var(--anp-table-grid-color);
 }
-body .markdown-preview-view:not(.cards):not(.table-disable) table thead tr > th,
-body .markdown-preview-view:not(.cards):not(.table-disable) table thead tr > th:first-child,
-body .markdown-preview-view:not(.cards):not(.table-disable) table thead tr > th:last-child,
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) thead tr > th,
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) thead tr > th:first-child,
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) thead tr > th:last-child,
-body .is-live-preview:not(.cards):not(.table-disable) table thead tr > th,
-body .is-live-preview:not(.cards):not(.table-disable) table thead tr > th:first-child,
-body .is-live-preview:not(.cards):not(.table-disable) table thead tr > th:last-child,
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) thead tr > th,
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) thead tr > th:first-child,
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) thead tr > th:last-child {
+.markdown-preview-view:not(.cards):not(.table-disable) table thead th, .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) thead th, .is-live-preview:not(.cards):not(.table-disable) table thead th, .is-live-preview.cards:not(.table-disable) table:not(.dataview) thead th {
   color: var(--anp-table-header-color);
   border-bottom: 2px solid var(--anp-table-header-color);
 }
-body .markdown-preview-view:not(.cards):not(.table-disable) table tbody tr:hover td,
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) tbody tr:hover td,
-body .is-live-preview:not(.cards):not(.table-disable) table tbody tr:hover td,
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) tbody tr:hover td {
+.markdown-preview-view:not(.cards):not(.table-disable) table tbody tr:hover td, .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) tbody tr:hover td, .is-live-preview:not(.cards):not(.table-disable) table tbody tr:hover td, .is-live-preview.cards:not(.table-disable) table:not(.dataview) tbody tr:hover td {
   background-color: var(--anp-table-hover);
 }
-body .markdown-preview-view:not(.cards):not(.table-disable) table th:not([align]),
-body .markdown-preview-view:not(.cards):not(.table-disable) table thead tr > th:first-child:not([align]),
-body .markdown-preview-view:not(.cards):not(.table-disable) table thead tr > th:not([align]),
-body .markdown-preview-view:not(.cards):not(.table-disable) table thead tr > th:last-child:not([align]),
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) th:not([align]),
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) thead tr > th:first-child:not([align]),
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) thead tr > th:not([align]),
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) thead tr > th:last-child:not([align]),
-body .is-live-preview:not(.cards):not(.table-disable) table th:not([align]),
-body .is-live-preview:not(.cards):not(.table-disable) table thead tr > th:first-child:not([align]),
-body .is-live-preview:not(.cards):not(.table-disable) table thead tr > th:not([align]),
-body .is-live-preview:not(.cards):not(.table-disable) table thead tr > th:last-child:not([align]),
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) th:not([align]),
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) thead tr > th:first-child:not([align]),
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) thead tr > th:not([align]),
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) thead tr > th:last-child:not([align]) {
-  text-align: center;
-}
-body .markdown-preview-view:not(.cards):not(.table-disable) table td:not([align]),
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) td:not([align]),
-body .is-live-preview:not(.cards):not(.table-disable) table td:not([align]),
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) td:not([align]) {
+.markdown-preview-view:not(.cards):not(.table-disable) table th:not([align]),
+.markdown-preview-view:not(.cards):not(.table-disable) table td:not([align]), .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) th:not([align]),
+.markdown-preview-view.cards:not(.table-disable) table:not(.dataview) td:not([align]), .is-live-preview:not(.cards):not(.table-disable) table th:not([align]),
+.is-live-preview:not(.cards):not(.table-disable) table td:not([align]), .is-live-preview.cards:not(.table-disable) table:not(.dataview) th:not([align]),
+.is-live-preview.cards:not(.table-disable) table:not(.dataview) td:not([align]) {
   text-align: center;
 }
 
-body .markdown-preview-view:not(.cards):not(.table-disable) th,
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) th,
-body .is-live-preview:not(.cards):not(.table-disable) th,
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) th {
+.markdown-preview-view:not(.cards):not(.table-disable) table th, .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) th, .is-live-preview:not(.cards):not(.table-disable) table th, .is-live-preview.cards:not(.table-disable) table:not(.dataview) th {
   background-color: var(--anp-table-header-background);
 }
-body .markdown-preview-view:not(.cards):not(.table-disable) tr:nth-child(2n) td,
-body .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) tr:nth-child(2n) td,
-body .is-live-preview:not(.cards):not(.table-disable) tr:nth-child(2n) td,
-body .is-live-preview.cards:not(.table-disable) table:not(.dataview) tr:nth-child(2n) td {
+.markdown-preview-view:not(.cards):not(.table-disable) table tr:nth-child(2n) td, .markdown-preview-view.cards:not(.table-disable) table:not(.dataview) tr:nth-child(2n) td, .is-live-preview:not(.cards):not(.table-disable) table tr:nth-child(2n) td, .is-live-preview.cards:not(.table-disable) table:not(.dataview) tr:nth-child(2n) td {
   background-color: var(--anp-table-stripe);
 }
 
-.th-highlight.markdown-preview-view:not(.cards):not(.table-disable) th, .th-highlight.markdown-preview-view.cards:not(.table-disable) table:not(.dataview) th, .th-highlight.is-live-preview:not(.cards):not(.table-disable) th, .th-highlight.is-live-preview.cards:not(.table-disable) table:not(.dataview) th {
+.th-highlight.markdown-preview-view:where(:not(.cards):not(.table-disable)) table th, .th-highlight.markdown-preview-view:where(.cards:not(.table-disable)) table:where(:not(.dataview)) th, .th-highlight.is-live-preview:where(:not(.cards):not(.table-disable)) table th, .th-highlight.is-live-preview:where(.cards:not(.table-disable)) table:where(:not(.dataview)) th {
   background-color: var(--anp-table-header-background);
 }
 
-.row-alt.markdown-preview-view:not(.cards):not(.table-disable) tr:nth-child(2n) td, .row-alt.markdown-preview-view.cards:not(.table-disable) table:not(.dataview) tr:nth-child(2n) td, .row-alt.is-live-preview:not(.cards):not(.table-disable) tr:nth-child(2n) td, .row-alt.is-live-preview.cards:not(.table-disable) table:not(.dataview) tr:nth-child(2n) td {
+.row-alt.markdown-preview-view:where(:not(.cards):not(.table-disable)) table tr:nth-child(2n) td, .row-alt.markdown-preview-view:where(.cards:not(.table-disable)) table:where(:not(.dataview)) tr:nth-child(2n) td, .row-alt.is-live-preview:where(:not(.cards):not(.table-disable)) table tr:nth-child(2n) td, .row-alt.is-live-preview:where(.cards:not(.table-disable)) table:where(:not(.dataview)) tr:nth-child(2n) td {
   background-color: var(--anp-table-stripe);
 }
 
-.col-alt.markdown-preview-view:not(.cards):not(.table-disable) tr td:nth-child(2n), .col-alt.markdown-preview-view.cards:not(.table-disable) table:not(.dataview) tr td:nth-child(2n), .col-alt.is-live-preview:not(.cards):not(.table-disable) tr td:nth-child(2n), .col-alt.is-live-preview.cards:not(.table-disable) table:not(.dataview) tr td:nth-child(2n) {
+.col-alt.markdown-preview-view:where(:not(.cards):not(.table-disable)) table tr td:nth-child(2n), .col-alt.markdown-preview-view:where(.cards:not(.table-disable)) table:where(:not(.dataview)) tr td:nth-child(2n), .col-alt.is-live-preview:where(:not(.cards):not(.table-disable)) table tr td:nth-child(2n), .col-alt.is-live-preview:where(.cards:not(.table-disable)) table:where(:not(.dataview)) tr td:nth-child(2n) {
   background-color: var(--anp-table-stripe);
 }
 
-.table-full.markdown-preview-view:not(.cards):not(.table-disable) td, .table-full.markdown-preview-view.cards:not(.table-disable) table:not(.dataview) td, .table-full.is-live-preview:not(.cards):not(.table-disable) td, .table-full.is-live-preview.cards:not(.table-disable) table:not(.dataview) td {
+.table-full.markdown-preview-view:where(:not(.cards):not(.table-disable)) table td, .table-full.markdown-preview-view:where(.cards:not(.table-disable)) table:where(:not(.dataview)) td, .table-full.is-live-preview:where(:not(.cards):not(.table-disable)) table td, .table-full.is-live-preview:where(.cards:not(.table-disable)) table:where(:not(.dataview)) td {
   background-color: var(--anp-table-stripe);
 }
 
-.checkered.markdown-preview-view:not(.cards):not(.table-disable) tr td:nth-child(2n),
-.checkered.markdown-preview-view:not(.cards):not(.table-disable) tr:nth-child(2n) td, .checkered.markdown-preview-view.cards:not(.table-disable) table:not(.dataview) tr td:nth-child(2n),
-.checkered.markdown-preview-view.cards:not(.table-disable) table:not(.dataview) tr:nth-child(2n) td, .checkered.is-live-preview:not(.cards):not(.table-disable) tr td:nth-child(2n),
-.checkered.is-live-preview:not(.cards):not(.table-disable) tr:nth-child(2n) td, .checkered.is-live-preview.cards:not(.table-disable) table:not(.dataview) tr td:nth-child(2n),
-.checkered.is-live-preview.cards:not(.table-disable) table:not(.dataview) tr:nth-child(2n) td {
+.checkered.markdown-preview-view:where(:not(.cards):not(.table-disable)) table tr td:nth-child(2n),
+.checkered.markdown-preview-view:where(:not(.cards):not(.table-disable)) table tr:nth-child(2n) td, .checkered.markdown-preview-view:where(.cards:not(.table-disable)) table:where(:not(.dataview)) tr td:nth-child(2n),
+.checkered.markdown-preview-view:where(.cards:not(.table-disable)) table:where(:not(.dataview)) tr:nth-child(2n) td, .checkered.is-live-preview:where(:not(.cards):not(.table-disable)) table tr td:nth-child(2n),
+.checkered.is-live-preview:where(:not(.cards):not(.table-disable)) table tr:nth-child(2n) td, .checkered.is-live-preview:where(.cards:not(.table-disable)) table:where(:not(.dataview)) tr td:nth-child(2n),
+.checkered.is-live-preview:where(.cards:not(.table-disable)) table:where(:not(.dataview)) tr:nth-child(2n) td {
   background-color: var(--anp-table-stripe);
 }
-.checkered.markdown-preview-view:not(.cards):not(.table-disable) tr:nth-child(2n) td:nth-child(2n), .checkered.markdown-preview-view.cards:not(.table-disable) table:not(.dataview) tr:nth-child(2n) td:nth-child(2n), .checkered.is-live-preview:not(.cards):not(.table-disable) tr:nth-child(2n) td:nth-child(2n), .checkered.is-live-preview.cards:not(.table-disable) table:not(.dataview) tr:nth-child(2n) td:nth-child(2n) {
+.checkered.markdown-preview-view:where(:not(.cards):not(.table-disable)) table tr:nth-child(2n) td:nth-child(2n), .checkered.markdown-preview-view:where(.cards:not(.table-disable)) table:where(:not(.dataview)) tr:nth-child(2n) td:nth-child(2n), .checkered.is-live-preview:where(:not(.cards):not(.table-disable)) table tr:nth-child(2n) td:nth-child(2n), .checkered.is-live-preview:where(.cards:not(.table-disable)) table:where(:not(.dataview)) tr:nth-child(2n) td:nth-child(2n) {
   background-color: var(--anp-table-header-background);
-}
-
-body .markdown-rendered:not(.cards):not(.table-disable) table,
-body .markdown-rendered.cards:not(.table-disable) table:not(.dataview) {
-  margin: 0 auto;
-}
-
-body .markdown-rendered:not(.cards):not(.table-disable) table,
-body .markdown-rendered.cards:not(.table-disable) table:not(.dataview) {
-  width: var(--anp-table-width-pct);
-  margin-left: calc(50% - var(--anp-table-width-pct) / 2);
-  margin-right: calc(50% - var(--anp-table-width-pct) / 2);
 }
 
 body {
@@ -1544,24 +1253,6 @@ body .bases-tbody {
   background-image: repeating-linear-gradient(to bottom, transparent 0 var(--bases-table-row-height), var(--anp-table-stripe) var(--bases-table-row-height) calc(2 * var(--bases-table-row-height)));
 }
 
-/*---------------------------------------------------------------
-* CODE SYNTAX HIGHLIGHTING (Dracula spec)
-*
-* Obsidian highlights code with Prism in reading view (.token.*) and
-* CodeMirror in the editor (.cm-*), funnelling both through a handful
-* of --code-* variables. Those set the broad Dracula mapping below;
-* the rules after them split out the token types Obsidian groups
-* together but Dracula colours differently.
-*
-*   keywords, storage, operators, tags   pink
-*   functions, attribute names            green
-*   strings                               yellow
-*   numbers, booleans, constants          purple
-*   classes, types, built-ins             cyan
-*   parameters                            orange italic
-*   comments                              #6272A4
-*   variables, properties, punctuation    foreground
-*---------------------------------------------------------------*/
 body {
   --code-normal: rgb(var(--ctp-text));
   --code-comment: rgb(var(--ctp-overlay0));
@@ -1640,17 +1331,6 @@ body .HyperMD-codeblock .cm-comment {
   font-style: italic;
 }
 
-/*---------------------------------------------------------------
-* DIAGRAMS (Dracula)
-*
-* Since 1.15 Obsidian draws Mermaid code blocks with Pele, which emits
-* an inline <svg class="pele"> and reads its colours from --pele-*
-* custom properties. Obsidian sets those on .mermaid from its public
-* --mermaid-* variables, so those are the ones a theme has to set.
-*
-* Variables left out here keep Obsidian's default, which already
-* follows the theme: background, title/heading/bold weights and fonts.
-*---------------------------------------------------------------*/
 body {
   --mermaid-text-color: rgb(var(--ctp-text));
   --mermaid-muted-color: rgb(var(--ctp-subtext0));
@@ -1677,35 +1357,14 @@ body {
   margin-inline: auto;
 }
 
-/*-----------------------------------
-Rainbow tags is a snippet by @raisabelatrix
-Link: https://gist.github.com/raisabelatrix/eb383f7e19b59f951430c2f3c6ed80b0
------------------------------------*/
-body.rainbow-tags {
-  --rainbow-tags-opacity: 0.3;
-  --r1-color: rgb(var(--ctp-red));
-  --r2-color: rgb(var(--ctp-peach));
-  --r3-color: rgb(var(--ctp-yellow));
-  --r4-color: rgb(var(--ctp-green));
-  --r5-color: rgb(var(--ctp-blue));
-  --r6-color: rgb(var(--ctp-lavender));
-  --r7-color: rgb(var(--ctp-mauve));
-  --r1-color-light: rgba(var(--ctp-red), var(--rainbow-tags-opacity));
-  --r2-color-light: rgba(var(--ctp-peach), var(--rainbow-tags-opacity));
-  --r3-color-light: rgba(var(--ctp-yellow), var(--rainbow-tags-opacity));
-  --r4-color-light: rgba(var(--ctp-green), var(--rainbow-tags-opacity));
-  --r5-color-light: rgba(var(--ctp-blue), var(--rainbow-tags-opacity));
-  --r6-color-light: rgba(var(--ctp-lavender), var(--rainbow-tags-opacity));
-  --r7-color-light: rgba(var(--ctp-mauve), var(--rainbow-tags-opacity));
-}
-
-body .workspace-leaf-content:not([data-type=search]) .nav-folder.mod-root .nav-folder > .nav-folder-children:is(.nav-file, .nav-folder) {
+body .workspace-leaf-content:not([data-type=search]) .nav-folder.mod-root .nav-folder > .nav-folder-children > :is(.nav-file, .nav-folder) {
   margin-left: var(--size-2-1);
 }
 body .workspace-leaf-content:not([data-type=search]) .tree-item .nav-folder-title {
   align-items: center;
 }
-body .workspace-leaf-content:not([data-type=search]) .tree-item .collapse-icon {
+
+body .workspace-leaf-content[data-type=file-explorer] .tree-item .collapse-icon {
   -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 27 24' fill='none' stroke='currentColor' stroke-linejoin='round' stroke-linecap='round' stroke-width='2'%3E%3Cpath d='M6 14l1.45-2.9A2 2 0 0 1 9.24 10H22a2 2 0 0 1 1.94 2.5l-1.55 6a2 2 0 0 1-1.94 1.5H4a2 2 0 0 1-2-2V5c0-1.1.9-2 2-2h3.93a2 2 0 0 1 1.66.9l.82 1.2a2 2 0 0 0 1.66.9H20a2 2 0 0 1 2 2v2'/%3E%3C/svg%3E%0A");
   -webkit-mask-repeat: no-repeat;
   background-color: currentColor;
@@ -1714,14 +1373,13 @@ body .workspace-leaf-content:not([data-type=search]) .tree-item .collapse-icon {
   height: 16px;
   width: 17px;
 }
-body .workspace-leaf-content:not([data-type=search]) .tree-item.is-collapsed .collapse-icon {
+body .workspace-leaf-content[data-type=file-explorer] .tree-item.is-collapsed .collapse-icon {
   -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 27 24' fill='none' stroke='currentColor' stroke-linejoin='round' stroke-linecap='round' stroke-width='2'%3E%3Cpath d='M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2z'/%3E%3Cpath d='M2 10h20' /%3E%3C/svg%3E%0A");
 }
-body .workspace-leaf-content:not([data-type=search]) .tree-item .collapse-icon svg {
+body .workspace-leaf-content[data-type=file-explorer] .tree-item .collapse-icon svg {
   display: none;
 }
 
-/*------------CUSTOM CHECKBOXES-----------*/
 /*----------------------------------
 This feature is inspired by Cecilia May's Primary theme: https://github.com/ceciliamay/obsidianmd-theme-primary
 None of the original code was used and only the checkbox ideas were utilised.
@@ -1732,267 +1390,29 @@ body [data-task=x] > p > input[type=checkbox]:checked, body [data-task=x][type=c
   --checkbox-color: rgb(var(--ctp-green));
   --checkbox-color-hover: rgb(var(--ctp-green));
 }
-body [data-task="!"] > input[type=checkbox]:checked:after,
-body [data-task="!"] > p > input[type=checkbox]:checked:after, body [data-task="!"][type=checkbox]:checked:after {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 512'%3E%3C!--!  --%3E%3Cpath d='M96 64c0-17.7-14.3-32-32-32S32 46.3 32 64V320c0 17.7 14.3 32 32 32s32-14.3 32-32V64zM64 480c22.1 0 40-17.9 40-40s-17.9-40-40-40s-40 17.9-40 40s17.9 40 40 40z'/%3E%3C/svg%3E");
-  -webkit-mask-size: 20%;
-}
-body [data-task="!"] > input[type=checkbox]:checked:before,
-body [data-task="!"] > p > input[type=checkbox]:checked:before, body [data-task="!"][type=checkbox]:checked:before {
-  color: var(--checkbox-color);
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
 body [data-task="!"] > input[type=checkbox]:checked,
 body [data-task="!"] > p > input[type=checkbox]:checked, body [data-task="!"][type=checkbox]:checked {
   --checkbox-color: rgb(var(--ctp-yellow));
   --checkbox-color-hover: rgb(var(--ctp-yellow));
 }
-body [data-task="?"] > input[type=checkbox]:checked:after,
-body [data-task="?"] > p > input[type=checkbox]:checked:after, body [data-task="?"][type=checkbox]:checked:after {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3C!--!  --%3E%3Cpath d='M256 512c141.4 0 256-114.6 256-256S397.4 0 256 0S0 114.6 0 256S114.6 512 256 512zM169.8 165.3c7.9-22.3 29.1-37.3 52.8-37.3h58.3c34.9 0 63.1 28.3 63.1 63.1c0 22.6-12.1 43.5-31.7 54.8L280 264.4c-.2 13-10.9 23.6-24 23.6c-13.3 0-24-10.7-24-24V250.5c0-8.6 4.6-16.5 12.1-20.8l44.3-25.4c4.7-2.7 7.6-7.7 7.6-13.1c0-8.4-6.8-15.1-15.1-15.1H222.6c-3.4 0-6.4 2.1-7.5 5.3l-.4 1.2c-4.4 12.5-18.2 19-30.6 14.6s-19-18.2-14.6-30.6l.4-1.2zM288 352c0 17.7-14.3 32-32 32s-32-14.3-32-32s14.3-32 32-32s32 14.3 32 32z'/%3E%3C/svg%3E");
-  -webkit-mask-size: contain;
-  background-color: rgb(var(--ctp-peach));
-  left: 0px;
+body [data-task="!"] > input[type=checkbox]:checked:after,
+body [data-task="!"] > p > input[type=checkbox]:checked:after, body [data-task="!"][type=checkbox]:checked:after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 512'%3E%3Cpath d='M96 64c0-17.7-14.3-32-32-32S32 46.3 32 64V320c0 17.7 14.3 32 32 32s32-14.3 32-32V64zM64 480c22.1 0 40-17.9 40-40s-17.9-40-40-40s-40 17.9-40 40s17.9 40 40 40z'/%3E%3C/svg%3E");
+  -webkit-mask-size: 20%;
 }
-body [data-task="?"] > input[type=checkbox]:checked:before,
-body [data-task="?"] > p > input[type=checkbox]:checked:before, body [data-task="?"][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-peach));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
-body [data-task="?"] > input[type=checkbox]:checked,
-body [data-task="?"] > p > input[type=checkbox]:checked, body [data-task="?"][type=checkbox]:checked {
-  --checkbox-color: transparent;
-  --checkbox-color-hover: transparent;
-  border-width: 0;
-}
-body [data-task="-"] > input[type=checkbox]:checked:after,
-body [data-task="-"] > p > input[type=checkbox]:checked:after, body [data-task="-"][type=checkbox]:checked:after {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 512'%3E%3C!--!  --%3E%3Cpath d='M310.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 210.7 54.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L114.7 256 9.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 301.3 265.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L205.3 256 310.6 150.6z'/%3E%3C/svg%3E");
-  -webkit-mask-size: 50%;
-}
-body [data-task="-"] > input[type=checkbox]:checked:before,
-body [data-task="-"] > p > input[type=checkbox]:checked:before, body [data-task="-"][type=checkbox]:checked:before {
-  color: var(--checkbox-color);
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
+body [data-task="-"] {
+  text-decoration: var(--checklist-done-decoration);
+  color: var(--checklist-done-color);
 }
 body [data-task="-"] > input[type=checkbox]:checked,
 body [data-task="-"] > p > input[type=checkbox]:checked, body [data-task="-"][type=checkbox]:checked {
   --checkbox-color: rgb(var(--ctp-red));
   --checkbox-color-hover: rgb(var(--ctp-red));
 }
-body [data-task="-"] {
-  text-decoration: var(--checklist-done-decoration);
-  color: var(--checklist-done-color);
-}
-body [data-task=b] > input[type=checkbox]:checked:after,
-body [data-task=b] > p > input[type=checkbox]:checked:after, body [data-task=b][type=checkbox]:checked:after {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3C!--!  --%3E%3Cpath d='M0 48V487.7C0 501.1 10.9 512 24.3 512c5 0 9.9-1.5 14-4.4L192 400 345.7 507.6c4.1 2.9 9 4.4 14 4.4c13.4 0 24.3-10.9 24.3-24.3V48c0-26.5-21.5-48-48-48H48C21.5 0 0 21.5 0 48z'/%3E%3C/svg%3E");
-  -webkit-mask-size: contain;
-  background-color: rgb(var(--ctp-red));
-  left: 0px;
-}
-body [data-task=b] > input[type=checkbox]:checked:before,
-body [data-task=b] > p > input[type=checkbox]:checked:before, body [data-task=b][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-red));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
-body [data-task=b] > input[type=checkbox]:checked,
-body [data-task=b] > p > input[type=checkbox]:checked, body [data-task=b][type=checkbox]:checked {
-  --checkbox-color: transparent;
-  --checkbox-color-hover: transparent;
-  border-width: 0;
-}
-body [data-task=I] > input[type=checkbox]:checked:after,
-body [data-task=I] > p > input[type=checkbox]:checked:after, body [data-task=I][type=checkbox]:checked:after {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3C!--!  --%3E%3Cpath d='M272 384c9.6-31.9 29.5-59.1 49.2-86.2l0 0c5.2-7.1 10.4-14.2 15.4-21.4c19.8-28.5 31.4-63 31.4-100.3C368 78.8 289.2 0 192 0S16 78.8 16 176c0 37.3 11.6 71.9 31.4 100.3c5 7.2 10.2 14.3 15.4 21.4l0 0c19.8 27.1 39.7 54.4 49.2 86.2H272zM192 512c44.2 0 80-35.8 80-80V416H112v16c0 44.2 35.8 80 80 80zM112 176c0 8.8-7.2 16-16 16s-16-7.2-16-16c0-61.9 50.1-112 112-112c8.8 0 16 7.2 16 16s-7.2 16-16 16c-44.2 0-80 35.8-80 80z'/%3E%3C/svg%3E");
-  -webkit-mask-size: contain;
-  background-color: rgb(var(--ctp-yellow));
-  left: 0px;
-}
-body [data-task=I] > input[type=checkbox]:checked:before,
-body [data-task=I] > p > input[type=checkbox]:checked:before, body [data-task=I][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-yellow));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
-body [data-task=I] > input[type=checkbox]:checked,
-body [data-task=I] > p > input[type=checkbox]:checked, body [data-task=I][type=checkbox]:checked {
-  --checkbox-color: transparent;
-  --checkbox-color-hover: transparent;
-  border-width: 0;
-}
-body [data-task=p] > input[type=checkbox]:checked:after,
-body [data-task=p] > p > input[type=checkbox]:checked:after, body [data-task=p][type=checkbox]:checked:after {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3C!--!  --%3E%3Cpath d='M313.4 32.9c26 5.2 42.9 30.5 37.7 56.5l-2.3 11.4c-5.3 26.7-15.1 52.1-28.8 75.2H464c26.5 0 48 21.5 48 48c0 25.3-19.5 46-44.3 47.9c7.7 8.5 12.3 19.8 12.3 32.1c0 23.4-16.8 42.9-38.9 47.1c4.4 7.2 6.9 15.8 6.9 24.9c0 21.3-13.9 39.4-33.1 45.6c.7 3.3 1.1 6.8 1.1 10.4c0 26.5-21.5 48-48 48H294.5c-19 0-37.5-5.6-53.3-16.1l-38.5-25.7C176 420.4 160 390.4 160 358.3V320 272 247.1c0-29.2 13.3-56.7 36-75l7.4-5.9c26.5-21.2 44.6-51 51.2-84.2l2.3-11.4c5.2-26 30.5-42.9 56.5-37.7zM32 192H96c17.7 0 32 14.3 32 32V448c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32V224c0-17.7 14.3-32 32-32z'/%3E%3C/svg%3E");
-  -webkit-mask-size: contain;
-  background-color: rgb(var(--ctp-green));
-  left: 0px;
-}
-body [data-task=p] > input[type=checkbox]:checked:before,
-body [data-task=p] > p > input[type=checkbox]:checked:before, body [data-task=p][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-green));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
-body [data-task=p] > input[type=checkbox]:checked,
-body [data-task=p] > p > input[type=checkbox]:checked, body [data-task=p][type=checkbox]:checked {
-  --checkbox-color: transparent;
-  --checkbox-color-hover: transparent;
-  border-width: 0;
-}
-body [data-task=c] > input[type=checkbox]:checked:after,
-body [data-task=c] > p > input[type=checkbox]:checked:after, body [data-task=c][type=checkbox]:checked:after {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3C!--!  --%3E%3Cpath d='M313.4 479.1c26-5.2 42.9-30.5 37.7-56.5l-2.3-11.4c-5.3-26.7-15.1-52.1-28.8-75.2H464c26.5 0 48-21.5 48-48c0-25.3-19.5-46-44.3-47.9c7.7-8.5 12.3-19.8 12.3-32.1c0-23.4-16.8-42.9-38.9-47.1c4.4-7.3 6.9-15.8 6.9-24.9c0-21.3-13.9-39.4-33.1-45.6c.7-3.3 1.1-6.8 1.1-10.4c0-26.5-21.5-48-48-48H294.5c-19 0-37.5 5.6-53.3 16.1L202.7 73.8C176 91.6 160 121.6 160 153.7V192v48 24.9c0 29.2 13.3 56.7 36 75l7.4 5.9c26.5 21.2 44.6 51 51.2 84.2l2.3 11.4c5.2 26 30.5 42.9 56.5 37.7zM32 320H96c17.7 0 32-14.3 32-32V64c0-17.7-14.3-32-32-32H32C14.3 32 0 46.3 0 64V288c0 17.7 14.3 32 32 32z'/%3E%3C/svg%3E");
-  -webkit-mask-size: 100%;
-  background-color: rgb(var(--ctp-red));
-  left: 0px;
-}
-body [data-task=c] > input[type=checkbox]:checked:before,
-body [data-task=c] > p > input[type=checkbox]:checked:before, body [data-task=c][type=checkbox]:checked:before {
-  color: var(--checkbox-color);
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
-body [data-task=c] > input[type=checkbox]:checked,
-body [data-task=c] > p > input[type=checkbox]:checked, body [data-task=c][type=checkbox]:checked {
-  --checkbox-color: transparent;
-  --checkbox-color-hover: transparent;
-  border-width: 0;
-}
-body [data-task=i] > input[type=checkbox]:checked:after,
-body [data-task=i] > p > input[type=checkbox]:checked:after, body [data-task=i][type=checkbox]:checked:after {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3C!--!  --%3E%3Cpath d='M256 512c141.4 0 256-114.6 256-256S397.4 0 256 0S0 114.6 0 256S114.6 512 256 512zM216 336h24V272H216c-13.3 0-24-10.7-24-24s10.7-24 24-24h48c13.3 0 24 10.7 24 24v88h8c13.3 0 24 10.7 24 24s-10.7 24-24 24H216c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-144c-17.7 0-32-14.3-32-32s14.3-32 32-32s32 14.3 32 32s-14.3 32-32 32z'/%3E%3C/svg%3E");
-  -webkit-mask-size: contain;
-  background-color: rgb(var(--ctp-blue));
-  left: 0px;
-}
-body [data-task=i] > input[type=checkbox]:checked:before,
-body [data-task=i] > p > input[type=checkbox]:checked:before, body [data-task=i][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-blue));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
-body [data-task=i] > input[type=checkbox]:checked,
-body [data-task=i] > p > input[type=checkbox]:checked, body [data-task=i][type=checkbox]:checked {
-  --checkbox-color: transparent;
-  --checkbox-color-hover: transparent;
-  border-width: 0;
-}
-body [data-task=l] > input[type=checkbox]:checked:after,
-body [data-task=l] > p > input[type=checkbox]:checked:after, body [data-task=l][type=checkbox]:checked:after {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3C!--!  --%3E%3Cpath d='M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 256c-35.3 0-64-28.7-64-64s28.7-64 64-64s64 28.7 64 64s-28.7 64-64 64z'/%3E%3C/svg%3E");
-  -webkit-mask-size: contain;
-  background-color: rgb(var(--ctp-mauve));
-  left: 0px;
-}
-body [data-task=l] > input[type=checkbox]:checked:before,
-body [data-task=l] > p > input[type=checkbox]:checked:before, body [data-task=l][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-mauve));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
-body [data-task=l] > input[type=checkbox]:checked,
-body [data-task=l] > p > input[type=checkbox]:checked, body [data-task=l][type=checkbox]:checked {
-  --checkbox-color: transparent;
-  --checkbox-color-hover: transparent;
-  border-width: 0;
-}
-body [data-task="*"] > input[type=checkbox]:checked:after,
-body [data-task="*"] > p > input[type=checkbox]:checked:after, body [data-task="*"][type=checkbox]:checked:after {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 576 512'%3E%3C!--!  --%3E%3Cpath d='M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z'/%3E%3C/svg%3E");
-  -webkit-mask-size: contain;
-  background-color: rgb(var(--ctp-yellow));
-  left: 0px;
-}
-body [data-task="*"] > input[type=checkbox]:checked:before,
-body [data-task="*"] > p > input[type=checkbox]:checked:before, body [data-task="*"][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-yellow));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
-body [data-task="*"] > input[type=checkbox]:checked,
-body [data-task="*"] > p > input[type=checkbox]:checked, body [data-task="*"][type=checkbox]:checked {
-  --checkbox-color: transparent;
-  --checkbox-color-hover: transparent;
-  border-width: 0;
-}
-body [data-task=n] > input[type=checkbox]:checked:after,
-body [data-task=n] > p > input[type=checkbox]:checked:after, body [data-task=n][type=checkbox]:checked:after {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3C!--!  --%3E%3Cpath d='M32 32C32 14.3 46.3 0 64 0H320c17.7 0 32 14.3 32 32s-14.3 32-32 32H290.5l11.4 148.2c36.7 19.9 65.7 53.2 79.5 94.7l1 3c3.3 9.8 1.6 20.5-4.4 28.8s-15.7 13.3-26 13.3H32c-10.3 0-19.9-4.9-26-13.3s-7.7-19.1-4.4-28.8l1-3c13.8-41.5 42.8-74.8 79.5-94.7L93.5 64H64C46.3 64 32 49.7 32 32zM160 384h64v96c0 17.7-14.3 32-32 32s-32-14.3-32-32V384z'/%3E%3C/svg%3E");
-  -webkit-mask-size: contain;
-  background-color: rgb(var(--ctp-maroon));
-  left: 0px;
-}
-body [data-task=n] > input[type=checkbox]:checked:before,
-body [data-task=n] > p > input[type=checkbox]:checked:before, body [data-task=n][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-maroon));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
-body [data-task=n] > input[type=checkbox]:checked,
-body [data-task=n] > p > input[type=checkbox]:checked, body [data-task=n][type=checkbox]:checked {
-  --checkbox-color: transparent;
-  --checkbox-color-hover: transparent;
-  border-width: 0;
-}
-body [data-task=S] > input[type=checkbox]:checked:after,
-body [data-task=S] > p > input[type=checkbox]:checked:after, body [data-task=S][type=checkbox]:checked:after {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3C!--!  --%3E%3Cpath d='M320 96H192L144.6 24.9C137.5 14.2 145.1 0 157.9 0H354.1c12.8 0 20.4 14.2 13.3 24.9L320 96zM192 128H320c3.8 2.5 8.1 5.3 13 8.4C389.7 172.7 512 250.9 512 416c0 53-43 96-96 96H96c-53 0-96-43-96-96C0 250.9 122.3 172.7 179 136.4l0 0 0 0c4.8-3.1 9.2-5.9 13-8.4zm84.1 96c0-11.1-9-20.1-20.1-20.1s-20.1 9-20.1 20.1v6c-5.6 1.2-10.9 2.9-15.9 5.1c-15 6.8-27.9 19.4-31.1 37.7c-1.8 10.2-.8 20 3.4 29c4.2 8.8 10.7 15 17.3 19.5c11.6 7.9 26.9 12.5 38.6 16l2.2 .7c13.9 4.2 23.4 7.4 29.3 11.7c2.5 1.8 3.4 3.2 3.8 4.1c.3 .8 .9 2.6 .2 6.7c-.6 3.5-2.5 6.4-8 8.8c-6.1 2.6-16 3.9-28.8 1.9c-6-1-16.7-4.6-26.2-7.9l0 0 0 0 0 0 0 0c-2.2-.8-4.3-1.5-6.3-2.1c-10.5-3.5-21.8 2.2-25.3 12.7s2.2 21.8 12.7 25.3c1.2 .4 2.7 .9 4.4 1.5c7.9 2.7 20.3 6.9 29.8 9.1V416c0 11.1 9 20.1 20.1 20.1s20.1-9 20.1-20.1v-5.5c5.4-1 10.5-2.5 15.4-4.6c15.7-6.7 28.4-19.7 31.6-38.7c1.8-10.4 1-20.3-3-29.4c-3.9-9-10.2-15.6-16.9-20.5c-12.2-8.8-28.3-13.7-40.4-17.4l-.8-.2c-14.2-4.3-23.8-7.3-29.9-11.4c-2.6-1.8-3.4-3-3.6-3.5c-.2-.3-.7-1.6-.1-5c.3-1.9 1.9-5.2 8.2-8.1c6.4-2.9 16.4-4.5 28.6-2.6c4.3 .7 17.9 3.3 21.7 4.3c10.7 2.8 21.6-3.5 24.5-14.2s-3.5-21.6-14.2-24.5c-4.4-1.2-14.4-3.2-21-4.4V224z'/%3E%3C/svg%3E");
-  -webkit-mask-size: contain;
-  background-color: rgb(var(--ctp-green));
-  left: 0px;
-}
-body [data-task=S] > input[type=checkbox]:checked:before,
-body [data-task=S] > p > input[type=checkbox]:checked:before, body [data-task=S][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-green));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
-body [data-task=S] > input[type=checkbox]:checked,
-body [data-task=S] > p > input[type=checkbox]:checked, body [data-task=S][type=checkbox]:checked {
-  --checkbox-color: transparent;
-  --checkbox-color-hover: transparent;
-  border-width: 0;
-}
-body [data-task="/"] > input[type=checkbox]:checked:after,
-body [data-task="/"] > p > input[type=checkbox]:checked:after, body [data-task="/"][type=checkbox]:checked:after {
-  background-color: transparent;
-}
-body [data-task="/"] > input[type=checkbox]:checked:before,
-body [data-task="/"] > p > input[type=checkbox]:checked:before, body [data-task="/"][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-subtext0));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
+body [data-task="-"] > input[type=checkbox]:checked:after,
+body [data-task="-"] > p > input[type=checkbox]:checked:after, body [data-task="-"][type=checkbox]:checked:after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 512'%3E%3Cpath d='M310.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 210.7 54.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L114.7 256 9.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 301.3 265.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L205.3 256 310.6 150.6z'/%3E%3C/svg%3E");
+  -webkit-mask-size: 50%;
 }
 body [data-task="/"] > input[type=checkbox]:checked,
 body [data-task="/"] > p > input[type=checkbox]:checked, body [data-task="/"][type=checkbox]:checked {
@@ -2000,20 +1420,139 @@ body [data-task="/"] > p > input[type=checkbox]:checked, body [data-task="/"][ty
   --checkbox-color-hover: rgba(var(--ctp-subtext0), 0.3);
   border-color: rgb(var(--ctp-subtext0)) !important;
 }
-body [data-task="<"] > input[type=checkbox]:checked:after,
-body [data-task="<"] > p > input[type=checkbox]:checked:after, body [data-task="<"][type=checkbox]:checked:after {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3C!--!  --%3E%3Cpath d='M96 32V64H48C21.5 64 0 85.5 0 112v48H448V112c0-26.5-21.5-48-48-48H352V32c0-17.7-14.3-32-32-32s-32 14.3-32 32V64H160V32c0-17.7-14.3-32-32-32S96 14.3 96 32zM448 192H0V464c0 26.5 21.5 48 48 48H400c26.5 0 48-21.5 48-48V192z'/%3E%3C/svg%3E");
+body [data-task="/"] > input[type=checkbox]:checked:after,
+body [data-task="/"] > p > input[type=checkbox]:checked:after, body [data-task="/"][type=checkbox]:checked:after {
+  background-color: transparent;
+}
+body [data-task="?"] > input[type=checkbox]:checked,
+body [data-task="?"] > p > input[type=checkbox]:checked, body [data-task="?"][type=checkbox]:checked {
+  --checkbox-color: transparent;
+  --checkbox-color-hover: transparent;
+  border-width: 0;
+}
+body [data-task="?"] > input[type=checkbox]:checked:after,
+body [data-task="?"] > p > input[type=checkbox]:checked:after, body [data-task="?"][type=checkbox]:checked:after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M256 512c141.4 0 256-114.6 256-256S397.4 0 256 0S0 114.6 0 256S114.6 512 256 512zM169.8 165.3c7.9-22.3 29.1-37.3 52.8-37.3h58.3c34.9 0 63.1 28.3 63.1 63.1c0 22.6-12.1 43.5-31.7 54.8L280 264.4c-.2 13-10.9 23.6-24 23.6c-13.3 0-24-10.7-24-24V250.5c0-8.6 4.6-16.5 12.1-20.8l44.3-25.4c4.7-2.7 7.6-7.7 7.6-13.1c0-8.4-6.8-15.1-15.1-15.1H222.6c-3.4 0-6.4 2.1-7.5 5.3l-.4 1.2c-4.4 12.5-18.2 19-30.6 14.6s-19-18.2-14.6-30.6l.4-1.2zM288 352c0 17.7-14.3 32-32 32s-32-14.3-32-32s14.3-32 32-32s32 14.3 32 32z'/%3E%3C/svg%3E");
   -webkit-mask-size: contain;
-  background-color: rgb(var(--ctp-teal));
+  background-color: rgb(var(--ctp-peach));
   left: 0px;
 }
-body [data-task="<"] > input[type=checkbox]:checked:before,
-body [data-task="<"] > p > input[type=checkbox]:checked:before, body [data-task="<"][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-teal));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
+body [data-task=b] > input[type=checkbox]:checked,
+body [data-task=b] > p > input[type=checkbox]:checked, body [data-task=b][type=checkbox]:checked {
+  --checkbox-color: transparent;
+  --checkbox-color-hover: transparent;
+  border-width: 0;
+}
+body [data-task=b] > input[type=checkbox]:checked:after,
+body [data-task=b] > p > input[type=checkbox]:checked:after, body [data-task=b][type=checkbox]:checked:after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath d='M0 48V487.7C0 501.1 10.9 512 24.3 512c5 0 9.9-1.5 14-4.4L192 400 345.7 507.6c4.1 2.9 9 4.4 14 4.4c13.4 0 24.3-10.9 24.3-24.3V48c0-26.5-21.5-48-48-48H48C21.5 0 0 21.5 0 48z'/%3E%3C/svg%3E");
+  -webkit-mask-size: contain;
+  background-color: rgb(var(--ctp-red));
+  left: 0px;
+}
+body [data-task=I] > input[type=checkbox]:checked,
+body [data-task=I] > p > input[type=checkbox]:checked, body [data-task=I][type=checkbox]:checked {
+  --checkbox-color: transparent;
+  --checkbox-color-hover: transparent;
+  border-width: 0;
+}
+body [data-task=I] > input[type=checkbox]:checked:after,
+body [data-task=I] > p > input[type=checkbox]:checked:after, body [data-task=I][type=checkbox]:checked:after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath d='M272 384c9.6-31.9 29.5-59.1 49.2-86.2l0 0c5.2-7.1 10.4-14.2 15.4-21.4c19.8-28.5 31.4-63 31.4-100.3C368 78.8 289.2 0 192 0S16 78.8 16 176c0 37.3 11.6 71.9 31.4 100.3c5 7.2 10.2 14.3 15.4 21.4l0 0c19.8 27.1 39.7 54.4 49.2 86.2H272zM192 512c44.2 0 80-35.8 80-80V416H112v16c0 44.2 35.8 80 80 80zM112 176c0 8.8-7.2 16-16 16s-16-7.2-16-16c0-61.9 50.1-112 112-112c8.8 0 16 7.2 16 16s-7.2 16-16 16c-44.2 0-80 35.8-80 80z'/%3E%3C/svg%3E");
+  -webkit-mask-size: contain;
+  background-color: rgb(var(--ctp-yellow));
+  left: 0px;
+}
+body [data-task=p] > input[type=checkbox]:checked,
+body [data-task=p] > p > input[type=checkbox]:checked, body [data-task=p][type=checkbox]:checked {
+  --checkbox-color: transparent;
+  --checkbox-color-hover: transparent;
+  border-width: 0;
+}
+body [data-task=p] > input[type=checkbox]:checked:after,
+body [data-task=p] > p > input[type=checkbox]:checked:after, body [data-task=p][type=checkbox]:checked:after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M313.4 32.9c26 5.2 42.9 30.5 37.7 56.5l-2.3 11.4c-5.3 26.7-15.1 52.1-28.8 75.2H464c26.5 0 48 21.5 48 48c0 25.3-19.5 46-44.3 47.9c7.7 8.5 12.3 19.8 12.3 32.1c0 23.4-16.8 42.9-38.9 47.1c4.4 7.2 6.9 15.8 6.9 24.9c0 21.3-13.9 39.4-33.1 45.6c.7 3.3 1.1 6.8 1.1 10.4c0 26.5-21.5 48-48 48H294.5c-19 0-37.5-5.6-53.3-16.1l-38.5-25.7C176 420.4 160 390.4 160 358.3V320 272 247.1c0-29.2 13.3-56.7 36-75l7.4-5.9c26.5-21.2 44.6-51 51.2-84.2l2.3-11.4c5.2-26 30.5-42.9 56.5-37.7zM32 192H96c17.7 0 32 14.3 32 32V448c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32V224c0-17.7 14.3-32 32-32z'/%3E%3C/svg%3E");
+  -webkit-mask-size: contain;
+  background-color: rgb(var(--ctp-green));
+  left: 0px;
+}
+body [data-task=c] > input[type=checkbox]:checked,
+body [data-task=c] > p > input[type=checkbox]:checked, body [data-task=c][type=checkbox]:checked {
+  --checkbox-color: transparent;
+  --checkbox-color-hover: transparent;
+  border-width: 0;
+}
+body [data-task=c] > input[type=checkbox]:checked:after,
+body [data-task=c] > p > input[type=checkbox]:checked:after, body [data-task=c][type=checkbox]:checked:after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M313.4 479.1c26-5.2 42.9-30.5 37.7-56.5l-2.3-11.4c-5.3-26.7-15.1-52.1-28.8-75.2H464c26.5 0 48-21.5 48-48c0-25.3-19.5-46-44.3-47.9c7.7-8.5 12.3-19.8 12.3-32.1c0-23.4-16.8-42.9-38.9-47.1c4.4-7.3 6.9-15.8 6.9-24.9c0-21.3-13.9-39.4-33.1-45.6c.7-3.3 1.1-6.8 1.1-10.4c0-26.5-21.5-48-48-48H294.5c-19 0-37.5 5.6-53.3 16.1L202.7 73.8C176 91.6 160 121.6 160 153.7V192v48 24.9c0 29.2 13.3 56.7 36 75l7.4 5.9c26.5 21.2 44.6 51 51.2 84.2l2.3 11.4c5.2 26 30.5 42.9 56.5 37.7zM32 320H96c17.7 0 32-14.3 32-32V64c0-17.7-14.3-32-32-32H32C14.3 32 0 46.3 0 64V288c0 17.7 14.3 32 32 32z'/%3E%3C/svg%3E");
+  -webkit-mask-size: 100%;
+  background-color: rgb(var(--ctp-red));
+  left: 0px;
+}
+body [data-task=i] > input[type=checkbox]:checked,
+body [data-task=i] > p > input[type=checkbox]:checked, body [data-task=i][type=checkbox]:checked {
+  --checkbox-color: transparent;
+  --checkbox-color-hover: transparent;
+  border-width: 0;
+}
+body [data-task=i] > input[type=checkbox]:checked:after,
+body [data-task=i] > p > input[type=checkbox]:checked:after, body [data-task=i][type=checkbox]:checked:after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M256 512c141.4 0 256-114.6 256-256S397.4 0 256 0S0 114.6 0 256S114.6 512 256 512zM216 336h24V272H216c-13.3 0-24-10.7-24-24s10.7-24 24-24h48c13.3 0 24 10.7 24 24v88h8c13.3 0 24 10.7 24 24s-10.7 24-24 24H216c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-144c-17.7 0-32-14.3-32-32s14.3-32 32-32s32 14.3 32 32s-14.3 32-32 32z'/%3E%3C/svg%3E");
+  -webkit-mask-size: contain;
+  background-color: rgb(var(--ctp-blue));
+  left: 0px;
+}
+body [data-task=l] > input[type=checkbox]:checked,
+body [data-task=l] > p > input[type=checkbox]:checked, body [data-task=l][type=checkbox]:checked {
+  --checkbox-color: transparent;
+  --checkbox-color-hover: transparent;
+  border-width: 0;
+}
+body [data-task=l] > input[type=checkbox]:checked:after,
+body [data-task=l] > p > input[type=checkbox]:checked:after, body [data-task=l][type=checkbox]:checked:after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath d='M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 256c-35.3 0-64-28.7-64-64s28.7-64 64-64s64 28.7 64 64s-28.7 64-64 64z'/%3E%3C/svg%3E");
+  -webkit-mask-size: contain;
+  background-color: rgb(var(--ctp-mauve));
+  left: 0px;
+}
+body [data-task="*"] > input[type=checkbox]:checked,
+body [data-task="*"] > p > input[type=checkbox]:checked, body [data-task="*"][type=checkbox]:checked {
+  --checkbox-color: transparent;
+  --checkbox-color-hover: transparent;
+  border-width: 0;
+}
+body [data-task="*"] > input[type=checkbox]:checked:after,
+body [data-task="*"] > p > input[type=checkbox]:checked:after, body [data-task="*"][type=checkbox]:checked:after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 576 512'%3E%3Cpath d='M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z'/%3E%3C/svg%3E");
+  -webkit-mask-size: contain;
+  background-color: rgb(var(--ctp-yellow));
+  left: 0px;
+}
+body [data-task=n] > input[type=checkbox]:checked,
+body [data-task=n] > p > input[type=checkbox]:checked, body [data-task=n][type=checkbox]:checked {
+  --checkbox-color: transparent;
+  --checkbox-color-hover: transparent;
+  border-width: 0;
+}
+body [data-task=n] > input[type=checkbox]:checked:after,
+body [data-task=n] > p > input[type=checkbox]:checked:after, body [data-task=n][type=checkbox]:checked:after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath d='M32 32C32 14.3 46.3 0 64 0H320c17.7 0 32 14.3 32 32s-14.3 32-32 32H290.5l11.4 148.2c36.7 19.9 65.7 53.2 79.5 94.7l1 3c3.3 9.8 1.6 20.5-4.4 28.8s-15.7 13.3-26 13.3H32c-10.3 0-19.9-4.9-26-13.3s-7.7-19.1-4.4-28.8l1-3c13.8-41.5 42.8-74.8 79.5-94.7L93.5 64H64C46.3 64 32 49.7 32 32zM160 384h64v96c0 17.7-14.3 32-32 32s-32-14.3-32-32V384z'/%3E%3C/svg%3E");
+  -webkit-mask-size: contain;
+  background-color: rgb(var(--ctp-maroon));
+  left: 0px;
+}
+body [data-task=S] > input[type=checkbox]:checked,
+body [data-task=S] > p > input[type=checkbox]:checked, body [data-task=S][type=checkbox]:checked {
+  --checkbox-color: transparent;
+  --checkbox-color-hover: transparent;
+  border-width: 0;
+}
+body [data-task=S] > input[type=checkbox]:checked:after,
+body [data-task=S] > p > input[type=checkbox]:checked:after, body [data-task=S][type=checkbox]:checked:after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M320 96H192L144.6 24.9C137.5 14.2 145.1 0 157.9 0H354.1c12.8 0 20.4 14.2 13.3 24.9L320 96zM192 128H320c3.8 2.5 8.1 5.3 13 8.4C389.7 172.7 512 250.9 512 416c0 53-43 96-96 96H96c-53 0-96-43-96-96C0 250.9 122.3 172.7 179 136.4l0 0 0 0c4.8-3.1 9.2-5.9 13-8.4zm84.1 96c0-11.1-9-20.1-20.1-20.1s-20.1 9-20.1 20.1v6c-5.6 1.2-10.9 2.9-15.9 5.1c-15 6.8-27.9 19.4-31.1 37.7c-1.8 10.2-.8 20 3.4 29c4.2 8.8 10.7 15 17.3 19.5c11.6 7.9 26.9 12.5 38.6 16l2.2 .7c13.9 4.2 23.4 7.4 29.3 11.7c2.5 1.8 3.4 3.2 3.8 4.1c.3 .8 .9 2.6 .2 6.7c-.6 3.5-2.5 6.4-8 8.8c-6.1 2.6-16 3.9-28.8 1.9c-6-1-16.7-4.6-26.2-7.9l0 0 0 0 0 0 0 0c-2.2-.8-4.3-1.5-6.3-2.1c-10.5-3.5-21.8 2.2-25.3 12.7s2.2 21.8 12.7 25.3c1.2 .4 2.7 .9 4.4 1.5c7.9 2.7 20.3 6.9 29.8 9.1V416c0 11.1 9 20.1 20.1 20.1s20.1-9 20.1-20.1v-5.5c5.4-1 10.5-2.5 15.4-4.6c15.7-6.7 28.4-19.7 31.6-38.7c1.8-10.4 1-20.3-3-29.4c-3.9-9-10.2-15.6-16.9-20.5c-12.2-8.8-28.3-13.7-40.4-17.4l-.8-.2c-14.2-4.3-23.8-7.3-29.9-11.4c-2.6-1.8-3.4-3-3.6-3.5c-.2-.3-.7-1.6-.1-5c.3-1.9 1.9-5.2 8.2-8.1c6.4-2.9 16.4-4.5 28.6-2.6c4.3 .7 17.9 3.3 21.7 4.3c10.7 2.8 21.6-3.5 24.5-14.2s-3.5-21.6-14.2-24.5c-4.4-1.2-14.4-3.2-21-4.4V224z'/%3E%3C/svg%3E");
+  -webkit-mask-size: contain;
+  background-color: rgb(var(--ctp-green));
+  left: 0px;
 }
 body [data-task="<"] > input[type=checkbox]:checked,
 body [data-task="<"] > p > input[type=checkbox]:checked, body [data-task="<"][type=checkbox]:checked {
@@ -2021,20 +1560,12 @@ body [data-task="<"] > p > input[type=checkbox]:checked, body [data-task="<"][ty
   --checkbox-color-hover: transparent;
   border-width: 0;
 }
-body [data-task=">"] > input[type=checkbox]:checked:after,
-body [data-task=">"] > p > input[type=checkbox]:checked:after, body [data-task=">"][type=checkbox]:checked:after {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3C!--!  --%3E%3Cpath d='M307 34.8c-11.5 5.1-19 16.6-19 29.2v64H176C78.8 128 0 206.8 0 304C0 417.3 81.5 467.9 100.2 478.1c2.5 1.4 5.3 1.9 8.1 1.9c10.9 0 19.7-8.9 19.7-19.7c0-7.5-4.3-14.4-9.8-19.5C108.8 431.9 96 414.4 96 384c0-53 43-96 96-96h96v64c0 12.6 7.4 24.1 19 29.2s25 3 34.4-5.4l160-144c6.7-6.1 10.6-14.7 10.6-23.8s-3.8-17.7-10.6-23.8l-160-144c-9.4-8.5-22.9-10.6-34.4-5.4z'/%3E%3C/svg%3E");
+body [data-task="<"] > input[type=checkbox]:checked:after,
+body [data-task="<"] > p > input[type=checkbox]:checked:after, body [data-task="<"][type=checkbox]:checked:after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath d='M96 32V64H48C21.5 64 0 85.5 0 112v48H448V112c0-26.5-21.5-48-48-48H352V32c0-17.7-14.3-32-32-32s-32 14.3-32 32V64H160V32c0-17.7-14.3-32-32-32S96 14.3 96 32zM448 192H0V464c0 26.5 21.5 48 48 48H400c26.5 0 48-21.5 48-48V192z'/%3E%3C/svg%3E");
   -webkit-mask-size: contain;
-  background-color: rgb(var(--ctp-sapphire));
+  background-color: rgb(var(--ctp-teal));
   left: 0px;
-}
-body [data-task=">"] > input[type=checkbox]:checked:before,
-body [data-task=">"] > p > input[type=checkbox]:checked:before, body [data-task=">"][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-sapphire));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
 }
 body [data-task=">"] > input[type=checkbox]:checked,
 body [data-task=">"] > p > input[type=checkbox]:checked, body [data-task=">"][type=checkbox]:checked {
@@ -2042,23 +1573,28 @@ body [data-task=">"] > p > input[type=checkbox]:checked, body [data-task=">"][ty
   --checkbox-color-hover: transparent;
   border-width: 0;
 }
+body [data-task=">"] > input[type=checkbox]:checked:after,
+body [data-task=">"] > p > input[type=checkbox]:checked:after, body [data-task=">"][type=checkbox]:checked:after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M307 34.8c-11.5 5.1-19 16.6-19 29.2v64H176C78.8 128 0 206.8 0 304C0 417.3 81.5 467.9 100.2 478.1c2.5 1.4 5.3 1.9 8.1 1.9c10.9 0 19.7-8.9 19.7-19.7c0-7.5-4.3-14.4-9.8-19.5C108.8 431.9 96 414.4 96 384c0-53 43-96 96-96h96v64c0 12.6 7.4 24.1 19 29.2s25 3 34.4-5.4l160-144c6.7-6.1 10.6-14.7 10.6-23.8s-3.8-17.7-10.6-23.8l-160-144c-9.4-8.5-22.9-10.6-34.4-5.4z'/%3E%3C/svg%3E");
+  -webkit-mask-size: contain;
+  background-color: rgb(var(--ctp-sapphire));
+  left: 0px;
+}
+body [data-task='"'] > input[type=checkbox]:checked,
+body [data-task='"'] > p > input[type=checkbox]:checked, body [data-task='"'][type=checkbox]:checked {
+  --checkbox-color: transparent;
+  --checkbox-color-hover: transparent;
+  border-width: 0;
+}
 body [data-task='"'] > input[type=checkbox]:checked:after,
 body [data-task='"'] > p > input[type=checkbox]:checked:after, body [data-task='"'][type=checkbox]:checked:after {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3C!--!  --%3E%3Cpath d='M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V320 288 216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H320c-35.3 0-64-28.7-64-64V320 288 216z'/%3E%3C/svg%3E");
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath d='M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V320 288 216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H320c-35.3 0-64-28.7-64-64V320 288 216z'/%3E%3C/svg%3E");
   -webkit-mask-size: contain;
   background-color: rgb(var(--ctp-subtext0));
   left: 0px;
 }
-body [data-task='"'] > input[type=checkbox]:checked:before,
-body [data-task='"'] > p > input[type=checkbox]:checked:before, body [data-task='"'][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-subtext0));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
-body [data-task='"'] > input[type=checkbox]:checked,
-body [data-task='"'] > p > input[type=checkbox]:checked, body [data-task='"'][type=checkbox]:checked {
+body [data-task=u] > input[type=checkbox]:checked,
+body [data-task=u] > p > input[type=checkbox]:checked, body [data-task=u][type=checkbox]:checked {
   --checkbox-color: transparent;
   --checkbox-color-hover: transparent;
   border-width: 0;
@@ -2070,16 +1606,8 @@ body [data-task=u] > p > input[type=checkbox]:checked:after, body [data-task=u][
   background-color: rgb(var(--ctp-green));
   left: 0px;
 }
-body [data-task=u] > input[type=checkbox]:checked:before,
-body [data-task=u] > p > input[type=checkbox]:checked:before, body [data-task=u][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-green));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
-body [data-task=u] > input[type=checkbox]:checked,
-body [data-task=u] > p > input[type=checkbox]:checked, body [data-task=u][type=checkbox]:checked {
+body [data-task=d] > input[type=checkbox]:checked,
+body [data-task=d] > p > input[type=checkbox]:checked, body [data-task=d][type=checkbox]:checked {
   --checkbox-color: transparent;
   --checkbox-color-hover: transparent;
   border-width: 0;
@@ -2091,16 +1619,8 @@ body [data-task=d] > p > input[type=checkbox]:checked:after, body [data-task=d][
   background-color: rgb(var(--ctp-red));
   left: 0px;
 }
-body [data-task=d] > input[type=checkbox]:checked:before,
-body [data-task=d] > p > input[type=checkbox]:checked:before, body [data-task=d][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-red));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
-body [data-task=d] > input[type=checkbox]:checked,
-body [data-task=d] > p > input[type=checkbox]:checked, body [data-task=d][type=checkbox]:checked {
+body [data-task=f] > input[type=checkbox]:checked,
+body [data-task=f] > p > input[type=checkbox]:checked, body [data-task=f][type=checkbox]:checked {
   --checkbox-color: transparent;
   --checkbox-color-hover: transparent;
   border-width: 0;
@@ -2112,16 +1632,8 @@ body [data-task=f] > p > input[type=checkbox]:checked:after, body [data-task=f][
   background-color: rgb(var(--ctp-red));
   left: 0px;
 }
-body [data-task=f] > input[type=checkbox]:checked:before,
-body [data-task=f] > p > input[type=checkbox]:checked:before, body [data-task=f][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-red));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
-body [data-task=f] > input[type=checkbox]:checked,
-body [data-task=f] > p > input[type=checkbox]:checked, body [data-task=f][type=checkbox]:checked {
+body [data-task=k] > input[type=checkbox]:checked,
+body [data-task=k] > p > input[type=checkbox]:checked, body [data-task=k][type=checkbox]:checked {
   --checkbox-color: transparent;
   --checkbox-color-hover: transparent;
   border-width: 0;
@@ -2133,16 +1645,8 @@ body [data-task=k] > p > input[type=checkbox]:checked:after, body [data-task=k][
   background-color: rgb(var(--ctp-yellow));
   left: 0px;
 }
-body [data-task=k] > input[type=checkbox]:checked:before,
-body [data-task=k] > p > input[type=checkbox]:checked:before, body [data-task=k][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-yellow));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
-body [data-task=k] > input[type=checkbox]:checked,
-body [data-task=k] > p > input[type=checkbox]:checked, body [data-task=k][type=checkbox]:checked {
+body [data-task=w] > input[type=checkbox]:checked,
+body [data-task=w] > p > input[type=checkbox]:checked, body [data-task=w][type=checkbox]:checked {
   --checkbox-color: transparent;
   --checkbox-color-hover: transparent;
   border-width: 0;
@@ -2153,20 +1657,6 @@ body [data-task=w] > p > input[type=checkbox]:checked:after, body [data-task=w][
   -webkit-mask-size: contain;
   background-color: rgb(var(--ctp-mauve));
   left: 0px;
-}
-body [data-task=w] > input[type=checkbox]:checked:before,
-body [data-task=w] > p > input[type=checkbox]:checked:before, body [data-task=w][type=checkbox]:checked:before {
-  color: rgb(var(--ctp-mauve));
-  margin: 0 3px;
-  position: absolute;
-  left: calc(var(--checkbox-size) * 1);
-  font-weight: bold;
-}
-body [data-task=w] > input[type=checkbox]:checked,
-body [data-task=w] > p > input[type=checkbox]:checked, body [data-task=w][type=checkbox]:checked {
-  --checkbox-color: transparent;
-  --checkbox-color-hover: transparent;
-  border-width: 0;
 }
 
 body [data-task="0"],
@@ -2290,7 +1780,7 @@ body .is-live-preview [data-task="9"]:not(.cm-active) {
   max-width: max-content;
 }
 
-/* Dirty Speech Bubble Fix */
+/* Cancel the Live Preview task-line indent so speech bubbles align */
 body .HyperMD-task-line[data-task="0"], body .HyperMD-task-line[data-task="1"], body .HyperMD-task-line[data-task="2"], body .HyperMD-task-line[data-task="3"], body .HyperMD-task-line[data-task="4"], body .HyperMD-task-line[data-task="5"], body .HyperMD-task-line[data-task="6"], body .HyperMD-task-line[data-task="7"], body .HyperMD-task-line[data-task="8"], body .HyperMD-task-line[data-task="9"] {
   text-indent: 0px !important;
 }
@@ -2336,6 +1826,7 @@ body [data-task="9"] {
 }
 
 :root .HyperMD-codeblock-begin {
+  /* CSS limit: numbering restarts when CodeMirror virtualises long blocks */
   counter-reset: line-numbers;
 }
 
@@ -2345,7 +1836,6 @@ body [data-task="9"] {
 }
 
 :root .HyperMD-codeblock.cm-line:not(.HyperMD-codeblock-begin):not(.HyperMD-codeblock-end)::before {
-  align-items: flex-end;
   border-right: 1px solid var(--scrollbar-thumb-bg);
   color: var(--text-faint);
   content: counter(line-numbers);
@@ -2353,7 +1843,6 @@ body [data-task="9"] {
   display: table-caption;
   font-size: 0.8em;
   height: 100%;
-  justify-content: flex-end;
   left: 0;
   padding-right: 0.5em;
   padding-top: 1px;
@@ -2388,69 +1877,55 @@ body .nav-file .nav-file-title[data-path]::before {
   width: var(--size-4-4);
 }
 
-body .nav-file .nav-file-title[data-path$=".md"]::before {
+body .nav-file .nav-file-title[data-path$=".md" i]::before {
   -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z'/%3E%3Cpath d='M14 2v6h6m-4 5H8m8 4H8m2-8H8'/%3E%3C/svg%3E%0A");
   -webkit-mask-repeat: no-repeat;
 }
 
-body .nav-file .nav-file-title[data-path$=".canvas"]::before {
+body .nav-file .nav-file-title[data-path$=".canvas" i]::before {
   -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3h7v9H3zm11 0h7v5h-7zm0 9h7v9h-7zM3 16h7v5H3z'/%3E%3C/svg%3E");
   -webkit-mask-repeat: no-repeat;
 }
 
-body .nav-file .nav-file-title[data-path$=".svg"]::before,
-body .nav-file .nav-file-title[data-path$=".bmp"]::before,
-body .nav-file .nav-file-title[data-path$=".jpg"]::before,
-body .nav-file .nav-file-title[data-path$=".gif"]::before,
-body .nav-file .nav-file-title[data-path$=".webp"]::before,
-body .nav-file .nav-file-title[data-path$=".jpeg"]::before,
-body .nav-file .nav-file-title[data-path$=".png"]::before {
+body .nav-file .nav-file-title[data-path$=".svg" i]::before,
+body .nav-file .nav-file-title[data-path$=".bmp" i]::before,
+body .nav-file .nav-file-title[data-path$=".jpg" i]::before,
+body .nav-file .nav-file-title[data-path$=".gif" i]::before,
+body .nav-file .nav-file-title[data-path$=".webp" i]::before,
+body .nav-file .nav-file-title[data-path$=".jpeg" i]::before,
+body .nav-file .nav-file-title[data-path$=".png" i]::before {
   -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z'/%3E%3Cpath d='M14 2v6h6'/%3E%3Ccircle cx='10' cy='13' r='2'/%3E%3Cpath d='m20 17-1.09-1.09a2 2 0 0 0-2.82 0L10 22'/%3E%3C/svg%3E%0A");
   -webkit-mask-repeat: no-repeat;
 }
 
-body .nav-file .nav-file-title[data-path$=".mp3"]::before,
-body .nav-file .nav-file-title[data-path$=".wav"]::before,
-body .nav-file .nav-file-title[data-path$=".m4a"]::before,
-body .nav-file .nav-file-title[data-path$=".ogg"]::before,
-body .nav-file .nav-file-title[data-path$=".flac"]::before,
-body .nav-file .nav-file-title[data-path$=".3gp"]::before {
+body .nav-file .nav-file-title[data-path$=".mp3" i]::before,
+body .nav-file .nav-file-title[data-path$=".wav" i]::before,
+body .nav-file .nav-file-title[data-path$=".m4a" i]::before,
+body .nav-file .nav-file-title[data-path$=".ogg" i]::before,
+body .nav-file .nav-file-title[data-path$=".flac" i]::before {
   -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18V5l12-2v13M9 9l12-2'/%3E%3Ccircle cx='6' cy='18' r='3'/%3E%3Ccircle cx='18' cy='16' r='3'/%3E%3C/svg%3E");
   -webkit-mask-repeat: no-repeat;
 }
 
-body .nav-file .nav-file-title[data-path$=".webm"]::before {
+body .nav-file .nav-file-title[data-path$=".webm" i]::before {
   -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M10 8l6 4-6 4V8z'/%3E%3C/svg%3E");
   -webkit-mask-repeat: no-repeat;
 }
 
-body .nav-file .nav-file-title[data-path$=".mp4"]::before,
-body .nav-file .nav-file-title[data-path$=".ogv"]::before,
-body .nav-file .nav-file-title[data-path$=".mov"]::before,
-body .nav-file .nav-file-title[data-path$=".mkv"]::before {
+body .nav-file .nav-file-title[data-path$=".mp4" i]::before,
+body .nav-file .nav-file-title[data-path$=".ogv" i]::before,
+body .nav-file .nav-file-title[data-path$=".mov" i]::before,
+body .nav-file .nav-file-title[data-path$=".mkv" i]::before,
+body .nav-file .nav-file-title[data-path$=".3gp" i]::before {
   -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 11v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8H4Z'/%3E%3Cpath d='m4 11-.88-2.87a2 2 0 0 1 1.33-2.5l11.48-3.5a2 2 0 0 1 2.5 1.32l.87 2.87L4 11.01Z'/%3E%3Cpath d='M6.6 4.99l3.38 4.2m1.88-5.81l3.38 4.2'/%3E%3C/svg%3E");
   -webkit-mask-repeat: no-repeat;
 }
 
-body .nav-file .nav-file-title[data-path$=".loom"]::before {
+body .nav-file .nav-file-title[data-path$=".loom" i]::before {
   -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v18'/%3E%3Crect width='18' height='18' x='3' y='3' rx='2'/%3E%3Cpath d='M3 9h18M3 15h18'/%3E%3C/svg%3E");
   -webkit-mask-repeat: no-repeat;
 }
 
-/*===============================================================
-* RAINBOW FOLDERS
-* Author: AnubisNekhet
-* https://www.buymeacoffee.com/anubisnekhet
-*===============================================================*/
-/*---------------------------------------------------------------
-* RAIBOW FOLDER VARIABLE
-
-* --rainbow-folder-color is a raw rgb variable whose value
-* is cycled per child folder in a folder tree.
-* Applying "inherit" to every child folder excluding first-order
-* child folders results in folders "inheriting" their parent
-* folder colors.
-*---------------------------------------------------------------*/
 .nav-folder-children > .nav-folder:nth-child(11n+2),
 .nav-files-container > div > .nav-folder:nth-child(11n+2),
 [data-type=bookmarks] .tree-item:nth-child(11n+2) {
@@ -2507,13 +1982,6 @@ body .nav-file .nav-file-title[data-path$=".loom"]::before {
   --rainbow-folder-color: var(--ctp-mauve);
 }
 
-/*---------------------------------------------------------------
-* FULL RAINBOW STYLE
-*
-* Each top-level folder keeps its colour as a solid title bar, while
-* its contents sit on the sidebar background with a light tint of that
-* colour, so file names stay readable on the saturated Dracula palette.
-*---------------------------------------------------------------*/
 body .nav-files-container > div > .nav-folder {
   --rainbow-color: rgb(var(--rainbow-folder-color));
   transition: background-color 0.4s;
@@ -2568,7 +2036,7 @@ body .nav-folder-title-content.is-being-renamed {
 }
 body .nav-file-title-content.is-being-renamed::selection,
 body .nav-folder-title-content.is-being-renamed::selection {
-  background-color: hsla(var(--color-accent-hsl), 0.2);
+  background-color: rgba(var(--ctp-accent), 0.2);
 }
 body .nav-file-title-content.is-being-renamed::selection {
   background-color: rgba(var(--ctp-accent), 0.2);
