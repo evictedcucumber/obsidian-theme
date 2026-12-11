@@ -13,9 +13,9 @@ of my code, please credit my theme in your CSS file, and specify
             https://www.buymeacoffee.com/anubisnekhet
 *===============================================================*/
 
-@use "modules/Core/index.scss" as *;
-@use "modules/Base/index.scss" as *;
-@use "modules/Workspace/index.scss" as *;
-@use "modules/Markdown-Elements/index.scss" as *;
-@use "modules/Features/index.scss" as *;
-@use "modules/Integrations/index.scss" as *;
+@use "modules/Core";
+@use "modules/Base";
+@use "modules/Workspace";
+@use "modules/Markdown-Elements";
+@use "modules/Features";
+@use "modules/Integrations";

@@ -1,8 +1,8 @@
-@use "canvas.scss" as *;
-@use "general-ui.scss" as *;
-@use "settings-page.scss" as *;
-@use "stacked-tabs.scss" as *;
-@use "translucency.scss" as *;
-@use "tabtitlebar.scss" as *;
-@use "Tabs/index.scss" as *;
-@use "Layouts/index.scss" as *;
+@use "canvas.scss";
+@use "general-ui.scss";
+@use "settings-page.scss";
+@use "stacked-tabs.scss";
+@use "translucency.scss";
+@use "tabtitlebar.scss";
+@use "Tabs";
+@use "Layouts";
