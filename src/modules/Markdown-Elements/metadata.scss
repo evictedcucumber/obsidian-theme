@@ -1,10 +1,9 @@
-.markdown-rendered.hide-metadata {
-    .metadata-container {
-        display: none !important;
-    }
+// Same as the Hider plugin's "Hide properties in Reading view"; editing views keep them
+.markdown-reading-view,
+.hide-metadata {
+    --metadata-display-reading: none;
 }
 
-// Same as the Hider plugin's "Hide properties in Reading view"; editing views keep them
-.markdown-reading-view {
-    --metadata-display-reading: none;
+.hide-metadata {
+    --metadata-display-editing: none;
 }

@@ -1,7 +1,11 @@
-img,
-iframe,
-video {
-    border-radius: var(--embed-corner-radius, 4px);
+.markdown-rendered,
+.markdown-source-view {
+
+    img,
+    iframe,
+    video {
+        border-radius: 4px;
+    }
 }
 
 

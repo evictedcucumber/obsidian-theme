@@ -1,43 +1,56 @@
-body {
+@use "sass:list";
 
-    .markdown-preview-view:not(.cards):not(.table-disable) table,
-    .markdown-preview-view.cards:not(.table-disable) table:not(.dataview),
-    .is-live-preview:not(.cards):not(.table-disable) table,
-    .is-live-preview.cards:not(.table-disable) table:not(.dataview) {
+$views: ".markdown-preview-view", ".is-live-preview";
 
-        & {
-            border: 1px solid var(--table-border-color);
-        }
+// Tables a note hasn't opted out of. A weak scope keeps the stripe rules below
+// the hover rule in specificity.
+@function table-scope($note: "", $weak: false) {
+    $plain: ":not(.cards):not(.table-disable)";
+    $card: ".cards:not(.table-disable)";
+    $not-dataview: ":not(.dataview)";
 
-        td,
-        th,
-        thead tr>th:first-child,
-        thead tr>th,
-        thead tr>th:last-child {
-            border: 1px solid var(--anp-table-grid-color);
-        }
+    @if $weak {
+        $plain: ":where(#{$plain})";
+        $card: ":where(#{$card})";
+        $not-dataview: ":where(#{$not-dataview})";
+    }
 
-        thead tr>th,
-        thead tr>th:first-child,
-        thead tr>th:last-child {
-            color: var(--anp-table-header-color);
-            border-bottom: 2px solid var(--anp-table-header-color);
-        }
+    $selectors: ();
 
-        tbody tr:hover td {
-            background-color: var(--anp-table-hover);
-        }
+    @each $view in $views {
+        $selectors: list.append($selectors, "#{$note}#{$view}#{$plain} table", comma);
+        $selectors: list.append($selectors, "#{$note}#{$view}#{$card} table#{$not-dataview}", comma);
+    }
 
-        th:not([align]),
-        thead tr>th:first-child:not([align]),
-        thead tr>th:not([align]),
-        thead tr>th:last-child:not([align]) {
-            text-align: center;
-        }
+    @return $selectors;
+}
 
-        td:not([align]) {
-            text-align: center;
-        }
+body .markdown-rendered:not(.cards):not(.table-disable) table,
+body .markdown-rendered.cards:not(.table-disable) table:not(.dataview) {
+    width: 100%;
+    margin: 0;
+}
+
+#{table-scope()} {
+    border: 1px solid var(--table-border-color);
+
+    td,
+    th {
+        border: 1px solid var(--anp-table-grid-color);
+    }
+
+    thead th {
+        color: var(--anp-table-header-color);
+        border-bottom: 2px solid var(--anp-table-header-color);
+    }
+
+    tbody tr:hover td {
+        background-color: var(--anp-table-hover);
+    }
+
+    th:not([align]),
+    td:not([align]) {
+        text-align: center;
     }
 }
 
@@ -82,53 +95,21 @@ $table-styling: th-highlight, row-alt, col-alt, full, checkered;
 }
 
 // th-highlight and row-alt apply to every table; the classes below opt in per note
-body {
-
-    .markdown-preview-view:not(.cards):not(.table-disable),
-    .markdown-preview-view.cards:not(.table-disable) table:not(.dataview),
-    .is-live-preview:not(.cards):not(.table-disable),
-    .is-live-preview.cards:not(.table-disable) table:not(.dataview) {
-        @include styling(th-highlight);
-        @include styling(row-alt);
-    }
+#{table-scope()} {
+    @include styling(th-highlight);
+    @include styling(row-alt);
 }
 
 @each $table-style in $table-styling {
-    @if $table-style !=full {
-        .#{$table-style} {
+    $note-class: ".#{$table-style}";
 
-            &.markdown-preview-view:not(.cards):not(.table-disable),
-            &.markdown-preview-view.cards:not(.table-disable) table:not(.dataview),
-            &.is-live-preview:not(.cards):not(.table-disable),
-            &.is-live-preview.cards:not(.table-disable) table:not(.dataview) {
-                @include styling($table-style);
-            }
-        }
+    @if $table-style ==full {
+        $note-class: ".table-full";
     }
 
-    @else {
-        .table-#{$table-style} {
-
-            &.markdown-preview-view:not(.cards):not(.table-disable),
-            &.markdown-preview-view.cards:not(.table-disable) table:not(.dataview),
-            &.is-live-preview:not(.cards):not(.table-disable),
-            &.is-live-preview.cards:not(.table-disable) table:not(.dataview) {
-                @include styling($table-style);
-            }
-        }
+    #{table-scope($note-class, $weak: true)} {
+        @include styling($table-style);
     }
-}
-
-body .markdown-rendered:not(.cards):not(.table-disable) table,
-body .markdown-rendered.cards:not(.table-disable) table:not(.dataview) {
-    margin: 0 auto;
-}
-
-body .markdown-rendered:not(.cards):not(.table-disable) table,
-body .markdown-rendered.cards:not(.table-disable) table:not(.dataview) {
-    width: var(--anp-table-width-pct);
-    margin-left: calc(50% - var(--anp-table-width-pct)/2);
-    margin-right: calc(50% - var(--anp-table-width-pct)/2);
 }
 
 // Bases tables match markdown tables: header bar, soft grid, stripes

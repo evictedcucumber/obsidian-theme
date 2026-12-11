@@ -43,7 +43,7 @@ body {
             padding-block-end: var(--anp-header-margin-value);
         }
 
-        .markdown-preview-view h#{$i} {
+        .markdown-rendered h#{$i} {
             margin-block-start: var(--anp-header-margin-value);
             margin-block-end: var(--anp-header-margin-value);
         }

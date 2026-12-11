@@ -1,10 +1,10 @@
 body {
     --italic-color: rgb(var(--ctp-yellow));
     --bold-color: rgb(var(--ctp-peach));
-    --text-highlight-bg: rgba(var(--ctp-yellow), 0.2);
 }
 
 .markdown-rendered .internal-link {
+    text-decoration-line: none;
 
     &:hover,
     &:active,
@@ -12,8 +12,6 @@ body {
     &.is-unresolved {
         text-decoration-line: none;
     }
-
-    text-decoration-line: none;
 }
 
 .cm-formatting-link-string {

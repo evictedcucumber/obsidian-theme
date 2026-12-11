@@ -1,12 +1,7 @@
-// Math blocks inside callouts render as spans, so this also matches them
 body span.math:not(.math-block) {
     color: rgb(var(--ctp-sky));
 }
 
 body .math-block {
     color: rgb(var(--ctp-mauve));
-}
-
-.math-block {
-    font-size: var(--font-size-lg);
 }

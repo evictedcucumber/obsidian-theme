@@ -13,7 +13,7 @@
         }
 
         background-color: color-mix(in srgb, var(--callout-color) 5%, transparent) !important;
-        color: var(--ctp-text);
+        color: rgb(var(--ctp-text));
     }
 
     .callout-content {

@@ -44,10 +44,11 @@ To skip the path, put `export VAULT := "/path/to/vault"` in an untracked `local.
 
 Add these to a note's `cssclasses` property.
 
-| Class                                                           | Effect                     |
-| --------------------------------------------------------------- | -------------------------- |
-| `hide-metadata`                                                 | Hides the Properties block |
-| `row-alt`, `col-alt`, `checkered`, `th-highlight`, `table-full` | Table styles               |
+| Class                                | Effect                               |
+| ------------------------------------ | ------------------------------------ |
+| `hide-metadata`                      | Hides the Properties block           |
+| `col-alt`, `checkered`, `table-full` | Extra table styles                   |
+| `table-disable`                      | Turns off table styling for the note |
 
 ## License
 
