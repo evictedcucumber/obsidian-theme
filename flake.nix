@@ -43,6 +43,7 @@
             mkdir -p $out
             cp theme.css manifest.json $out/
           '';
+          meta.license = pkgs.lib.licenses.gpl3Only;
         };
       });
 

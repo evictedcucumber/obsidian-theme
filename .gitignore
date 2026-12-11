@@ -7,3 +7,5 @@ result-*
 .direnv/
 local.just
 /.claude/worktrees
+.env*
+.claude/settings.local.json
