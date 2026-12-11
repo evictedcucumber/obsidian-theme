@@ -1,6 +1,5 @@
-@use "rainbow-tags.scss" as *;
-@use "collapse-folders.scss" as *;
-@use "custom-checkboxes.scss" as *;
-@use "codeblock-numbers.scss" as *;
-@use "file-icons.scss" as *;
-@use "Rainbow-File-Browser/index.scss" as *;
+@use "collapse-folders.scss";
+@use "custom-checkboxes.scss";
+@use "codeblock-numbers.scss";
+@use "file-icons.scss";
+@use "Rainbow-File-Browser";
