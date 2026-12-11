@@ -13,7 +13,7 @@ build:
     sass src/base.scss theme.css --no-source-map --no-charset
 
 # Copy the theme into a vault (default: $VAULT), alongside any other installed themes
-install vault="": build
+install vault="":
     #!/usr/bin/env bash
     set -euo pipefail
     vault="${1:-${VAULT:-}}"
@@ -26,6 +26,20 @@ install vault="": build
         exit 1
     fi
     theme_name=$(sed -n 's/.*"name": *"\([^"]*\)".*/\1/p' manifest.json)
+    if [[ -z "$theme_name" || "$theme_name" == *$'\n'* || "$theme_name" == */* || "$theme_name" == .* ]]; then
+        echo "manifest.json needs one \"name\" on its own line, without / or a leading ." >&2
+        exit 1
+    fi
+    just build
     dest="$vault/.obsidian/themes/$theme_name"
     mkdir -p -- "$dest"
-    cp -- theme.css manifest.json "$dest/"
+    for file in theme.css manifest.json; do
+        cp -- "$file" "$dest/.$file.tmp"
+    done
+    for file in theme.css manifest.json; do
+        mv -- "$dest/.$file.tmp" "$dest/$file"
+    done
+
+# Format Markdown and JSON with prettier
+fmt:
+    prettier --write .
