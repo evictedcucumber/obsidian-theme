@@ -4,7 +4,7 @@
     --card-foreground-color: var(--background-primary);
     --divider-color: transparent;
     --tab-outline-color: transparent;
-    --divider-color-hover: var(--backgrouund-modifier-border);
+    --divider-color-hover: var(--background-modifier-border);
     --divider-width: 4px;
     --divider-width-hover: 4px;
     --tab-container-background: var(--card-background-color);
@@ -29,15 +29,6 @@
         --ribbon-background: var(--card-background-color);
         --ribbon-background-collapsed: var(--card-background-color);
         --titlebar-background: var(--card-background-color);
-    }
-
-    &.is-focused {
-
-        &,
-        .sidebar-toggle-button,
-        .workspace-tabs.mod-top {
-            --tab-container-background: var(--card-background-color);
-        }
     }
 
     .mod-left-split .workspace-tabs .workspace-leaf,
@@ -154,8 +145,8 @@
     }
 
     .workspace-drop-overlay:before {
-        width: calc(100% - 6px - 0 * 2);
-        height: calc(100% - 6px - 0 * 2);
+        width: calc(100% - 6px);
+        height: calc(100% - 6px);
         margin: auto;
     }
 }

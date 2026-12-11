@@ -1,12 +1,7 @@
-@use 'cards.scss' as *;
+@use 'cards.scss';
 
 :root .workspace,
 :root .app-container,
 :root .horizontal-main-container {
     background-color: var(--tab-container-background);
-}
-
-body {
-    --tab-outline-color: transparent;
-    --divider-color: transparent;
 }

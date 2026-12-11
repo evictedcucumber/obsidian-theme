@@ -38,14 +38,17 @@
         --file-header-font-size: var(--font-ui-medium);
     }
 
-    // `visibility: hidden` stops the hidden header intercepting drag and click (https://drafts.csswg.org/css-display/#visibility)
+    // `pointer-events: none` stops the hidden header intercepting drag and click; `opacity` keeps it focusable for `:focus-within`
     .workspace-leaf-content .view-header>div {
-        transition: visibility var(--title-bar-duration) var(--title-bar-delay);
-        visibility: visible;
+        opacity: 1;
+        transition: opacity var(--title-bar-duration) var(--title-bar-delay);
         z-index: 1;
     }
 
-    .workspace-leaf-content .view-header:not(:hover, :focus-within)>div {
-        visibility: hidden;
+    @media (hover: hover) {
+        .workspace-leaf-content .view-header:not(:hover, :focus-within)>div {
+            opacity: 0;
+            pointer-events: none;
+        }
     }
 }

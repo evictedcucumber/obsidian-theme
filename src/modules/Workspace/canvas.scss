@@ -1,11 +1,6 @@
 .canvas-card-menu {
     box-shadow: none;
     border: 1px solid var(--background-modifier-border);
-    background-color: var(--background-secondary);
-
-    .canvas-card-menu-button svg {
-        fill: var(--background-secondary);
-    }
 
     .canvas-card-menu-button {
         &:hover {
@@ -15,8 +10,6 @@
 }
 
 .canvas-controls button {
-    background-color: var(--background-secondary);
-
     &:hover {
         filter: brightness(95%);
     }

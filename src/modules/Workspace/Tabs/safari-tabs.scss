@@ -1,5 +1,8 @@
-:root body {
+:root body:not(.is-mobile) {
     --header-height: 40px;
+}
+
+:root body {
     --tab-stacked-header-width: 40px;
 }
 
@@ -54,10 +57,6 @@
     margin-left: 0;
 }
 
-:root .mod-root:not(.mod-left-split):not(.mod-right-split) .workspace-tabs:not(.mod-stacked) .workspace-tab-header-inner {
-    padding: 7px 8px;
-}
-
 :root .mod-root:not(.mod-left-split):not(.mod-right-split) .workspace-tabs:not(.mod-stacked) {
     .workspace-tab-header-inner {
         padding: 0 4px 0 8px;
@@ -69,10 +68,6 @@
     .workspace-tab-header-inner-icon {
         color: var(--text-muted);
     }
-}
-
-:root .workspace .mod-root .workspace-tab-header-inner::after {
-    display: none;
 }
 
 :root .mod-root:not(.mod-left-split):not(.mod-right-split) .workspace-tabs:not(.mod-stacked) .workspace-tab-header.is-active {
