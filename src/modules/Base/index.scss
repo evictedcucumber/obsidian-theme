@@ -1,13 +1,11 @@
-@use "editor.scss" as *;
+@use "editor.scss";
 
-@use "cursor-modifications.scss" as *;
+@use "file-preview.scss";
 
-@use "file-preview.scss" as *;
+@use "graph.scss";
 
-@use "graph.scss" as *;
+@use "rtl.scss";
 
-@use "rtl.scss" as *;
+@use "print.scss";
 
-@use "print.scss" as *;
-
-@use "pdf.scss" as *;
+@use "pdf.scss";

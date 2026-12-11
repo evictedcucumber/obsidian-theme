@@ -5,7 +5,6 @@ body .markdown-source-view {
 }
 
 .markdown-source-view:not(.is-live-preview) {
-    --font-text: var(--font-text-theme), var(--font-interface);
     --h1-font: var(--font-text, inherit);
     --h2-font: var(--font-text, inherit);
     --h3-font: var(--font-text, inherit);
@@ -14,30 +13,21 @@ body .markdown-source-view {
     --h6-font: var(--font-text, inherit);
 }
 
-.markdown-source-view.is-live-preview {
-    --font-text: var(--font-text-theme), var(--font-interface);
-}
-
-.markdown-preview-view {
-    --font-text: var(--font-text-theme), var(--font-interface);
-}
-
 .cm-lineNumbers .cm-gutterElement.cm-active {
     color: var(--interactive-accent);
 }
 
 /* Show zero-width spaces */
-.ͼ2 .cm-specialChar {
+.markdown-source-view .cm-specialChar {
     color: rgb(var(--ctp-red));
 }
 
 .markdown-source-view.mod-cm6 .edit-block-button {
     background-color: var(--background-secondary);
     cursor: pointer;
-    border: 1px solid var(--background-modifer-border);
+    border: 1px solid var(--background-modifier-border);
 
     &:hover {
-        background-color: var(--background-secondary);
         background-color: var(--background-secondary);
         opacity: 1;
     }
@@ -45,14 +35,17 @@ body .markdown-source-view {
 
 .markdown-source-view.mod-cm6 .cm-embed-block:hover .edit-block-button:hover {
     background-color: var(--background-secondary);
-    border: 1px solid var(--background-modifer-border);
+    border: 1px solid var(--background-modifier-border);
     opacity: 1;
 }
 
-.ͼ2 .cm-panels-bottom {
+.markdown-source-view .cm-panels-bottom {
     border-top: 1px solid rgb(var(--ctp-surface1));
 
     input {
+        background-color: transparent;
+        font-family: var(--font-monospace);
+        width: 100%;
 
         &:hover,
         &:focus,
@@ -60,13 +53,9 @@ body .markdown-source-view {
             border: none;
             box-shadow: none;
         }
-
-        background-color: transparent;
-        font-family: var(--font-monospace);
-        width: 100%;
     }
 }
 
-.ͼp .cm-vim-panel {
+.markdown-source-view .cm-vim-panel {
     font-family: var(--font-monospace);
 }

@@ -1,8 +1,5 @@
 body {
     --ctp-accent: var(--ctp-mauve);
-    --anp-bold-color: var(--ctp-peach);
-    --anp-italic-color: var(--ctp-yellow);
-    --anp-highlight-color: var(--ctp-yellow);
 }
 
 .theme-dark {
@@ -12,8 +9,6 @@ body {
     --text-selection: rgba(var(--ctp-accent), 0.25);
     --text-accent: rgb(var(--ctp-accent));
     --text-accent-hover: rgb(var(--ctp-accent));
-    --text-highlight-bg: rgba(var(--ctp-accent), 0.4);
-    --text-highlight-bg-active: rgba(var(--ctp-accent), 0.6);
     --interactive-accent: rgb(var(--ctp-accent));
     --interactive-accent-rgb: var(--ctp-accent);
     --interactive-accent-hover: rgb(var(--ctp-accent));
@@ -27,7 +22,6 @@ body {
     --tag-border-color-hover: rgba(var(--ctp-accent), 0.15);
     --nav-item-background-selected: rgba(var(--ctp-accent), 0.2);
     --heading-formatting: rgb(var(--ctp-accent));
-    --icon-color-focused: rgb(var(--ctp-accent));
 }
 
 .theme-dark {
@@ -91,9 +85,9 @@ body {
     --background-modifier-message: rgba(var(--ctp-crust), 0.9);
     --modal-border-color: rgb(var(--ctp-surface0));
     --text-normal: rgb(var(--ctp-text));
-    --text-muted: rgb(var(--ctp-overlay2));
-    --text-muted-rgb: var(--ctp-overlay2);
-    --text-faint: rgb(var(--ctp-subtext0));
+    --text-muted: rgb(var(--ctp-subtext0));
+    --text-muted-rgb: var(--ctp-subtext0);
+    --text-faint: rgb(var(--ctp-overlay2));
     --text-error: rgb(var(--ctp-red));
     --text-error-hover: rgba(var(--ctp-red), 0.8);
     --text-success: rgb(var(--ctp-green));
@@ -101,17 +95,13 @@ body {
     --interactive-normal: rgb(var(--ctp-surface0));
     --interactive-hover: rgb(var(--ctp-surface1));
     --interactive-success: rgb(var(--ctp-green));
-    --workspace-background-translucent: rgba(var(--ctp-crust), 0.6);
     --blockquote-background-color: rgba(var(--ctp-crust), 0.5);
-    --width-image-gallery: 200px;
-    --min-width-image: 50%;
-    --max-width-image: 90%;
     --drag-ghost-background: rgb(var(--ctp-text));
     --drag-ghost-text-color: rgb(var(--ctp-crust));
     --nav-indentation-guide-color: rgb(var(--ctp-overlay0));
     --titlebar-text-color-focused: var(--color-accent);
     --callout-title-padding: var(--size-4-2);
-    --table-border-width: var(--anp-table-thickness, 1px);
+    --table-border-width: 1px;
     --table-border-color: rgb(var(--ctp-overlay0));
     --anp-table-grid-color: color-mix(in srgb, rgb(var(--ctp-overlay0)) 45%, transparent);
     --anp-table-header-background: rgb(var(--ctp-surface1));
@@ -138,37 +128,20 @@ body {
     --background-modifier-border-focus: rgb(var(--ctp-surface2));
     --anp-speech-bubble-opacity: 0.9;
     --background-modifier-cover: rgba(var(--ctp-mantle), 0.4);
-
-    &.theme-dark {
-        --canvas-color: rgb(var(--ctp-overlay0));
-    }
+    --canvas-color: rgb(var(--ctp-overlay0));
 }
 
 body {
-    --anp-rainbow-folder-border-opacity: 1;
-    --anp-rainbow-folder-collapse-border-custom: #00000044;
     --anp-preview-width-pct: 95%;
-    --anp-preview-width-max: 800px;
     --anp-header-margin-value: 4px;
     --list-indent: 1em;
-    --anp-file-label-align: 1;
     --font-text-theme: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     --font-interface-theme: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     --font-monospace-theme: "OpenMono Nerd", "OpenMono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    --tab-stacked-pane-width: calc(var(--anp-tab-stacked-pane-width, 1) * var(--file-line-width));
-    --anp-table-width-pct: 100%;
+    --tab-stacked-pane-width: var(--file-line-width);
     --code-background: var(--background-secondary-alt);
-    --canvas-color: rgb(var(--ctp-overlay2));
-    --card-background-color: rgb(var(--ctp-crust));
-    --card-foreground-color: rgb(var(--ctp-base));
-    --tab-inactive-color: rgb(var(--ctp-mantle));
     --callout-padding: 0;
-    --callout-title-padding: var(--size-4-2);
     --callout-content-padding: var(--size-4-2);
-    --background-modifier-active: hsla(var(--color-accent-hsl), 0.1);
-    --pdf-background: var(--background-primary);
     --pdf-dark-opacity: 1;
-    --pdf-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15), 0 2px 8px transparent;
     --pdf-sidebar-background: var(--background-primary);
-    --pdf-thumbnail-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15), 0 2px 8px transparent;
 }
