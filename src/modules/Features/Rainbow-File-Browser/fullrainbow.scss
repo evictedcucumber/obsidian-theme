@@ -75,10 +75,6 @@ body {
         }
     }
 
-    .nav-file-title-content.is-being-renamed::selection {
-        background-color: rgba(var(--ctp-accent), 0.2);
-    }
-
     .nav-files-container {
         .nav-folder>.nav-folder-children {
             padding: 0 5px 0 5px;
