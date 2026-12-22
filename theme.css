@@ -43,6 +43,18 @@ body {
 
 body {
   --ctp-accent: var(--ctp-mauve);
+  --anp-preview-width-pct: 95%;
+  --anp-header-margin-value: 4px;
+  --list-indent: 1em;
+  --font-text-theme: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-interface-theme: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-monospace-theme: "OpenMono Nerd", "OpenMono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --tab-stacked-pane-width: var(--file-line-width);
+  --code-background: var(--background-secondary-alt);
+  --callout-padding: 0;
+  --callout-content-padding: var(--size-4-2);
+  --pdf-dark-opacity: 1;
+  --pdf-sidebar-background: var(--background-primary);
 }
 
 .theme-dark {
@@ -65,9 +77,6 @@ body {
   --tag-border-color-hover: rgba(var(--ctp-accent), 0.15);
   --nav-item-background-selected: rgba(var(--ctp-accent), 0.2);
   --heading-formatting: rgb(var(--ctp-accent));
-}
-
-.theme-dark {
   --mono-rgb-0: var(--ctp-crust);
   --mono-rgb-100: var(--ctp-text);
   --color-red-rgb: var(--ctp-red);
@@ -153,14 +162,6 @@ body {
   --anp-table-hover: color-mix(in srgb, rgb(var(--ctp-accent)) 12%, transparent);
   --icon-color-focused: var(--color-accent);
   --embed-block-shadow-hover: none;
-}
-
-@supports (color: contrast-color(red)) {
-  .theme-dark {
-    --text-on-accent: contrast-color(rgb(var(--ctp-accent)));
-  }
-}
-.theme-dark {
   color-scheme: dark;
   --highlight-mix-blend-mode: none;
   --background-modifier-border: rgb(var(--ctp-surface0));
@@ -171,21 +172,11 @@ body {
   --canvas-color: rgb(var(--ctp-overlay0));
 }
 
-body {
-  --anp-preview-width-pct: 95%;
-  --anp-header-margin-value: 4px;
-  --list-indent: 1em;
-  --font-text-theme: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-interface-theme: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-monospace-theme: "OpenMono Nerd", "OpenMono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  --tab-stacked-pane-width: var(--file-line-width);
-  --code-background: var(--background-secondary-alt);
-  --callout-padding: 0;
-  --callout-content-padding: var(--size-4-2);
-  --pdf-dark-opacity: 1;
-  --pdf-sidebar-background: var(--background-primary);
+@supports (color: contrast-color(red)) {
+  .theme-dark {
+    --text-on-accent: contrast-color(rgb(var(--ctp-accent)));
+  }
 }
-
 body .markdown-source-view .cm-active.cm-line {
   background-color: rgba(var(--ctp-surface1), 0.4);
 }
@@ -260,14 +251,8 @@ body .markdown-preview-section {
   opacity: 1;
 }
 
-.markdown-preview-view {
-  font-weight: normal;
-}
-
-.markdown-source-view {
-  font-weight: normal;
-}
-
+.markdown-preview-view,
+.markdown-source-view,
 .is-live-preview {
   font-weight: normal;
 }
@@ -391,10 +376,6 @@ body.theme-dark .pdf-viewer .page {
   scrollbar-width: none;
 }
 
-.popover.hover-popover.is-loaded {
-  animation: fade 0.2s;
-}
-
 .popover .markdown-embed-link {
   --icon-color: var(--text-normal);
   --icon-color-hover: var(--text-faint);
@@ -418,16 +399,11 @@ body.theme-dark .pdf-viewer .page {
   background-color: var(--background-modifier-active-hover);
 }
 
-.workspace,
-.horizontal-main-container,
 :root .mod-vertical .workspace-tabs {
   background-color: var(--tab-container-background);
 }
 
-.nav-file-title-content {
-  flex-grow: 1;
-}
-
+.nav-file-title-content,
 .nav-folder-title-content {
   flex-grow: 1;
 }
@@ -731,13 +707,9 @@ body.theme-dark .pdf-viewer .page {
   border-radius: 0px var(--radius-xl) var(--radius-xl) 0px;
   margin-top: 2px;
   border-width: 1px 1px 0px 1px;
-}
-:root body .side-dock-actions {
   border-style: solid;
   border-color: var(--tab-outline-color);
   background-color: var(--card-foreground-color);
-}
-:root body .side-dock-actions {
   padding: var(--size-4-2) var(--size-4-1) var(--size-4-3);
 }
 :root body .workspace-split.mod-left-split .workspace-sidedock-vault-profile {
@@ -1208,14 +1180,6 @@ body .markdown-rendered.cards:not(.table-disable) table:not(.dataview) {
   background-color: var(--anp-table-stripe);
 }
 
-.th-highlight.markdown-preview-view:where(:not(.cards):not(.table-disable)) table th, .th-highlight.markdown-preview-view:where(.cards:not(.table-disable)) table:where(:not(.dataview)) th, .th-highlight.is-live-preview:where(:not(.cards):not(.table-disable)) table th, .th-highlight.is-live-preview:where(.cards:not(.table-disable)) table:where(:not(.dataview)) th {
-  background-color: var(--anp-table-header-background);
-}
-
-.row-alt.markdown-preview-view:where(:not(.cards):not(.table-disable)) table tr:nth-child(2n) td, .row-alt.markdown-preview-view:where(.cards:not(.table-disable)) table:where(:not(.dataview)) tr:nth-child(2n) td, .row-alt.is-live-preview:where(:not(.cards):not(.table-disable)) table tr:nth-child(2n) td, .row-alt.is-live-preview:where(.cards:not(.table-disable)) table:where(:not(.dataview)) tr:nth-child(2n) td {
-  background-color: var(--anp-table-stripe);
-}
-
 .col-alt.markdown-preview-view:where(:not(.cards):not(.table-disable)) table tr td:nth-child(2n), .col-alt.markdown-preview-view:where(.cards:not(.table-disable)) table:where(:not(.dataview)) tr td:nth-child(2n), .col-alt.is-live-preview:where(:not(.cards):not(.table-disable)) table tr td:nth-child(2n), .col-alt.is-live-preview:where(.cards:not(.table-disable)) table:where(:not(.dataview)) tr td:nth-child(2n) {
   background-color: var(--anp-table-stripe);
 }
@@ -1659,16 +1623,7 @@ body [data-task=w] > p > input[type=checkbox]:checked:after, body [data-task=w][
   left: 0px;
 }
 
-body [data-task="0"],
-body [data-task="1"],
-body [data-task="2"],
-body [data-task="3"],
-body [data-task="4"],
-body [data-task="5"],
-body [data-task="6"],
-body [data-task="7"],
-body [data-task="8"],
-body [data-task="9"] {
+body [data-task="0"], body [data-task="1"], body [data-task="2"], body [data-task="3"], body [data-task="4"], body [data-task="5"], body [data-task="6"], body [data-task="7"], body [data-task="8"], body [data-task="9"] {
   margin-inline-start: -15px;
   padding: 3px 10px !important;
   border-radius: 3px 10px 10px 10px;
@@ -1677,106 +1632,33 @@ body [data-task="9"] {
   --bold-color: var(--text-normal);
   --italic-color: var(--text-normal);
 }
-body [data-task="0"] p,
-body [data-task="1"] p,
-body [data-task="2"] p,
-body [data-task="3"] p,
-body [data-task="4"] p,
-body [data-task="5"] p,
-body [data-task="6"] p,
-body [data-task="7"] p,
-body [data-task="8"] p,
-body [data-task="9"] p {
+body [data-task="0"] p, body [data-task="1"] p, body [data-task="2"] p, body [data-task="3"] p, body [data-task="4"] p, body [data-task="5"] p, body [data-task="6"] p, body [data-task="7"] p, body [data-task="8"] p, body [data-task="9"] p {
   margin-top: 0;
   margin-bottom: 0;
 }
-body [data-task="0"] .task-list-item-checkbox,
-body [data-task="1"] .task-list-item-checkbox,
-body [data-task="2"] .task-list-item-checkbox,
-body [data-task="3"] .task-list-item-checkbox,
-body [data-task="4"] .task-list-item-checkbox,
-body [data-task="5"] .task-list-item-checkbox,
-body [data-task="6"] .task-list-item-checkbox,
-body [data-task="7"] .task-list-item-checkbox,
-body [data-task="8"] .task-list-item-checkbox,
-body [data-task="9"] .task-list-item-checkbox {
+body [data-task="0"] .task-list-item-checkbox, body [data-task="1"] .task-list-item-checkbox, body [data-task="2"] .task-list-item-checkbox, body [data-task="3"] .task-list-item-checkbox, body [data-task="4"] .task-list-item-checkbox, body [data-task="5"] .task-list-item-checkbox, body [data-task="6"] .task-list-item-checkbox, body [data-task="7"] .task-list-item-checkbox, body [data-task="8"] .task-list-item-checkbox, body [data-task="9"] .task-list-item-checkbox {
   display: none;
 }
-body [data-task="0"]::selection,
-body [data-task="1"]::selection,
-body [data-task="2"]::selection,
-body [data-task="3"]::selection,
-body [data-task="4"]::selection,
-body [data-task="5"]::selection,
-body [data-task="6"]::selection,
-body [data-task="7"]::selection,
-body [data-task="8"]::selection,
-body [data-task="9"]::selection {
+body [data-task="0"]::selection, body [data-task="1"]::selection, body [data-task="2"]::selection, body [data-task="3"]::selection, body [data-task="4"]::selection, body [data-task="5"]::selection, body [data-task="6"]::selection, body [data-task="7"]::selection, body [data-task="8"]::selection, body [data-task="9"]::selection {
   background-color: rgba(var(--ctp-text), 0.2);
 }
 
-body.theme-dark [data-task="0"],
-body.theme-dark [data-task="1"],
-body.theme-dark [data-task="2"],
-body.theme-dark [data-task="3"],
-body.theme-dark [data-task="4"],
-body.theme-dark [data-task="5"],
-body.theme-dark [data-task="6"],
-body.theme-dark [data-task="7"],
-body.theme-dark [data-task="8"],
-body.theme-dark [data-task="9"] {
+body.theme-dark [data-task="0"], body.theme-dark [data-task="1"], body.theme-dark [data-task="2"], body.theme-dark [data-task="3"], body.theme-dark [data-task="4"], body.theme-dark [data-task="5"], body.theme-dark [data-task="6"], body.theme-dark [data-task="7"], body.theme-dark [data-task="8"], body.theme-dark [data-task="9"] {
   --text-normal: var(--background-primary);
 }
-body.theme-dark [data-task="0"]::selection,
-body.theme-dark [data-task="1"]::selection,
-body.theme-dark [data-task="2"]::selection,
-body.theme-dark [data-task="3"]::selection,
-body.theme-dark [data-task="4"]::selection,
-body.theme-dark [data-task="5"]::selection,
-body.theme-dark [data-task="6"]::selection,
-body.theme-dark [data-task="7"]::selection,
-body.theme-dark [data-task="8"]::selection,
-body.theme-dark [data-task="9"]::selection {
+body.theme-dark [data-task="0"]::selection, body.theme-dark [data-task="1"]::selection, body.theme-dark [data-task="2"]::selection, body.theme-dark [data-task="3"]::selection, body.theme-dark [data-task="4"]::selection, body.theme-dark [data-task="5"]::selection, body.theme-dark [data-task="6"]::selection, body.theme-dark [data-task="7"]::selection, body.theme-dark [data-task="8"]::selection, body.theme-dark [data-task="9"]::selection {
   background-color: rgba(var(--ctp-crust), 0.2);
-  background: rgba(var(--ctp-crust), 0.2);
 }
-body.theme-dark [data-task="0"],
-body.theme-dark [data-task="1"],
-body.theme-dark [data-task="2"],
-body.theme-dark [data-task="3"],
-body.theme-dark [data-task="4"],
-body.theme-dark [data-task="5"],
-body.theme-dark [data-task="6"],
-body.theme-dark [data-task="7"],
-body.theme-dark [data-task="8"],
-body.theme-dark [data-task="9"] {
+body.theme-dark [data-task="0"], body.theme-dark [data-task="1"], body.theme-dark [data-task="2"], body.theme-dark [data-task="3"], body.theme-dark [data-task="4"], body.theme-dark [data-task="5"], body.theme-dark [data-task="6"], body.theme-dark [data-task="7"], body.theme-dark [data-task="8"], body.theme-dark [data-task="9"] {
   transition: background-color 0.2s, background 0.2s, border-radius 0.2s;
 }
 
-body .is-live-preview [data-task="0"].cm-active,
-body .is-live-preview [data-task="1"].cm-active,
-body .is-live-preview [data-task="2"].cm-active,
-body .is-live-preview [data-task="3"].cm-active,
-body .is-live-preview [data-task="4"].cm-active,
-body .is-live-preview [data-task="5"].cm-active,
-body .is-live-preview [data-task="6"].cm-active,
-body .is-live-preview [data-task="7"].cm-active,
-body .is-live-preview [data-task="8"].cm-active,
-body .is-live-preview [data-task="9"].cm-active {
+body .is-live-preview [data-task="0"].cm-active, body .is-live-preview [data-task="1"].cm-active, body .is-live-preview [data-task="2"].cm-active, body .is-live-preview [data-task="3"].cm-active, body .is-live-preview [data-task="4"].cm-active, body .is-live-preview [data-task="5"].cm-active, body .is-live-preview [data-task="6"].cm-active, body .is-live-preview [data-task="7"].cm-active, body .is-live-preview [data-task="8"].cm-active, body .is-live-preview [data-task="9"].cm-active {
   border-radius: 0;
   --text-normal: rgb(var(--ctp-text));
   background: rgba(var(--ctp-surface1), 0.4);
 }
-body .is-live-preview [data-task="0"]:not(.cm-active),
-body .is-live-preview [data-task="1"]:not(.cm-active),
-body .is-live-preview [data-task="2"]:not(.cm-active),
-body .is-live-preview [data-task="3"]:not(.cm-active),
-body .is-live-preview [data-task="4"]:not(.cm-active),
-body .is-live-preview [data-task="5"]:not(.cm-active),
-body .is-live-preview [data-task="6"]:not(.cm-active),
-body .is-live-preview [data-task="7"]:not(.cm-active),
-body .is-live-preview [data-task="8"]:not(.cm-active),
-body .is-live-preview [data-task="9"]:not(.cm-active) {
+body .is-live-preview [data-task="0"]:not(.cm-active), body .is-live-preview [data-task="1"]:not(.cm-active), body .is-live-preview [data-task="2"]:not(.cm-active), body .is-live-preview [data-task="3"]:not(.cm-active), body .is-live-preview [data-task="4"]:not(.cm-active), body .is-live-preview [data-task="5"]:not(.cm-active), body .is-live-preview [data-task="6"]:not(.cm-active), body .is-live-preview [data-task="7"]:not(.cm-active), body .is-live-preview [data-task="8"]:not(.cm-active), body .is-live-preview [data-task="9"]:not(.cm-active) {
   max-width: max-content;
 }
 
@@ -2036,9 +1918,6 @@ body .nav-folder-title-content.is-being-renamed {
 }
 body .nav-file-title-content.is-being-renamed::selection,
 body .nav-folder-title-content.is-being-renamed::selection {
-  background-color: rgba(var(--ctp-accent), 0.2);
-}
-body .nav-file-title-content.is-being-renamed::selection {
   background-color: rgba(var(--ctp-accent), 0.2);
 }
 body .nav-files-container .nav-folder > .nav-folder-children {
