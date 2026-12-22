@@ -1,11 +1,9 @@
-@use "sass:map";
 @use "sass:color";
 @use "sass:math";
 @use "colorschemes/dracula.scss" as *;
-$color-list: "rosewater", "flamingo", "pink", "mauve", "red", "maroon", "peach", "yellow", "green", "teal", "sky", "sapphire", "blue", "lavender", "text", "subtext1", "subtext0", "overlay2", "overlay1", "overlay0", "surface2", "surface1", "surface0", "base", "mantle", "crust";
 
 body {
-  @each $color-name in $color-list {
-    --ctp-#{$color-name}: #{math.round(color.channel(map.get($theme-dracula, ctp-#{$color-name}), "red", $space: rgb))}, #{math.round(color.channel(map.get($theme-dracula, ctp-#{$color-name}), "green", $space: rgb))}, #{math.round(color.channel(map.get($theme-dracula, ctp-#{$color-name}), "blue", $space: rgb))};
+  @each $name, $color in $theme-dracula {
+    --#{$name}: #{math.round(color.channel($color, "red", $space: rgb))}, #{math.round(color.channel($color, "green", $space: rgb))}, #{math.round(color.channel($color, "blue", $space: rgb))};
   }
 }

@@ -1,5 +1,17 @@
 body {
     --ctp-accent: var(--ctp-mauve);
+    --anp-preview-width-pct: 95%;
+    --anp-header-margin-value: 4px;
+    --list-indent: 1em;
+    --font-text-theme: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-interface-theme: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-monospace-theme: "OpenMono Nerd", "OpenMono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --tab-stacked-pane-width: var(--file-line-width);
+    --code-background: var(--background-secondary-alt);
+    --callout-padding: 0;
+    --callout-content-padding: var(--size-4-2);
+    --pdf-dark-opacity: 1;
+    --pdf-sidebar-background: var(--background-primary);
 }
 
 .theme-dark {
@@ -22,9 +34,6 @@ body {
     --tag-border-color-hover: rgba(var(--ctp-accent), 0.15);
     --nav-item-background-selected: rgba(var(--ctp-accent), 0.2);
     --heading-formatting: rgb(var(--ctp-accent));
-}
-
-.theme-dark {
     --mono-rgb-0: var(--ctp-crust);
     --mono-rgb-100: var(--ctp-text);
     --color-red-rgb: var(--ctp-red);
@@ -110,17 +119,6 @@ body {
     --anp-table-hover: color-mix(in srgb, rgb(var(--ctp-accent)) 12%, transparent);
     --icon-color-focused: var(--color-accent);
     --embed-block-shadow-hover: none;
-}
-
-// Text on accent backgrounds follows the accent's luminance (dark text on light
-// accents, light text on dark ones) instead of always using the base colour
-@supports (color: contrast-color(red)) {
-    .theme-dark {
-        --text-on-accent: contrast-color(rgb(var(--ctp-accent)));
-    }
-}
-
-.theme-dark {
     color-scheme: dark;
     --highlight-mix-blend-mode: none;
     --background-modifier-border: rgb(var(--ctp-surface0));
@@ -131,17 +129,10 @@ body {
     --canvas-color: rgb(var(--ctp-overlay0));
 }
 
-body {
-    --anp-preview-width-pct: 95%;
-    --anp-header-margin-value: 4px;
-    --list-indent: 1em;
-    --font-text-theme: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    --font-interface-theme: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    --font-monospace-theme: "OpenMono Nerd", "OpenMono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    --tab-stacked-pane-width: var(--file-line-width);
-    --code-background: var(--background-secondary-alt);
-    --callout-padding: 0;
-    --callout-content-padding: var(--size-4-2);
-    --pdf-dark-opacity: 1;
-    --pdf-sidebar-background: var(--background-primary);
+// Text on accent backgrounds follows the accent's luminance (dark text on light
+// accents, light text on dark ones) instead of always using the base colour
+@supports (color: contrast-color(red)) {
+    .theme-dark {
+        --text-on-accent: contrast-color(rgb(var(--ctp-accent)));
+    }
 }
