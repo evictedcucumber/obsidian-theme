@@ -47,16 +47,11 @@
     background-color: var(--background-modifier-active-hover);
 }
 
-.workspace,
-.horizontal-main-container,
 :root .mod-vertical .workspace-tabs {
     background-color: var(--tab-container-background);
 }
 
-.nav-file-title-content {
-    flex-grow: 1;
-}
-
+.nav-file-title-content,
 .nav-folder-title-content {
     flex-grow: 1;
 }
