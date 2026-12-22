@@ -1,0 +1,17 @@
+pre-commit:
+  parallel: true
+  jobs:
+    - name: prettier
+      glob: "*.{md,json,yml}"
+      run: prettier --check {staged_files}
+    - name: nixfmt
+      glob: "*.nix"
+      run: nixfmt --check {staged_files}
+    - name: just
+      glob: justfile
+      run: just --fmt --check
+
+pre-push:
+  jobs:
+    - name: committed theme.css matches a fresh build
+      run: just build && git diff HEAD --exit-code --stat -- theme.css

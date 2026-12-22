@@ -22,8 +22,11 @@
           packages = [
             pkgs.dart-sass
             pkgs.just
+            pkgs.lefthook
+            pkgs.nixfmt
             pkgs.prettier
           ];
+          shellHook = "lefthook install >/dev/null";
         };
       });
 
