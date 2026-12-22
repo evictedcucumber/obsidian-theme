@@ -12,6 +12,8 @@ nix develop -c just build
 
 This compiles `src/base.scss` to `theme.css`, which is committed. With [direnv](https://direnv.net), run `direnv allow` once to load the dev shell automatically, then use `just build`. Without Nix, install [Dart Sass](https://sass-lang.com/dart-sass) and [just](https://just.systems) and run `just build`.
 
+Run `just --list` in the dev shell to see every recipe.
+
 `nix build` puts `theme.css` and `manifest.json` in `./result`.
 
 ## Install
