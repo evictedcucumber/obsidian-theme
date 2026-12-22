@@ -54,61 +54,37 @@ body .markdown-rendered.cards:not(.table-disable) table:not(.dataview) {
     }
 }
 
-$table-styling: th-highlight, row-alt, col-alt, full, checkered;
-
-@mixin styling($style) {
-    @if $style ==th-highlight {
-        th {
-            background-color: var(--anp-table-header-background);
-        }
-    }
-
-    @if $style ==row-alt {
-        tr:nth-child(2n) td {
-            background-color: var(--anp-table-stripe);
-        }
-    }
-
-    @if $style ==col-alt {
-        tr td:nth-child(2n) {
-            background-color: var(--anp-table-stripe);
-        }
-    }
-
-    @if $style ==checkered {
-
-        tr td:nth-child(2n),
-        tr:nth-child(2n) td {
-            background-color: var(--anp-table-stripe);
-        }
-
-        tr:nth-child(2n) td:nth-child(2n) {
-            background-color: var(--anp-table-header-background);
-        }
-    }
-
-    @if $style ==full {
-        td {
-            background-color: var(--anp-table-stripe);
-        }
-    }
-}
-
-// th-highlight and row-alt apply to every table; the classes below opt in per note
 #{table-scope()} {
-    @include styling(th-highlight);
-    @include styling(row-alt);
-}
-
-@each $table-style in $table-styling {
-    $note-class: ".#{$table-style}";
-
-    @if $table-style ==full {
-        $note-class: ".table-full";
+    th {
+        background-color: var(--anp-table-header-background);
     }
 
-    #{table-scope($note-class, $weak: true)} {
-        @include styling($table-style);
+    tr:nth-child(2n) td {
+        background-color: var(--anp-table-stripe);
+    }
+}
+
+// Opt-in styles, set per note through cssclasses
+#{table-scope(".col-alt", $weak: true)} {
+    tr td:nth-child(2n) {
+        background-color: var(--anp-table-stripe);
+    }
+}
+
+#{table-scope(".table-full", $weak: true)} {
+    td {
+        background-color: var(--anp-table-stripe);
+    }
+}
+
+#{table-scope(".checkered", $weak: true)} {
+    tr td:nth-child(2n),
+    tr:nth-child(2n) td {
+        background-color: var(--anp-table-stripe);
+    }
+
+    tr:nth-child(2n) td:nth-child(2n) {
+        background-color: var(--anp-table-header-background);
     }
 }
 
